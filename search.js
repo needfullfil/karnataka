@@ -1,1 +1,307 @@
-const _0x28c69f=_0x2683,_0x4efdd1=_0x2683,_0xba7fe0=_0x2683,_0x25621d=_0x2683,_0x504fd9=_0x2683;(function(_0x9240e6,_0x2494c2){const _0x1e0fff={_0x4d104d:0x1ad,_0xdb28a5:0x145,_0x16a68b:0x135,_0x5b6e48:0x14d},_0x41a8a7=_0x2683,_0xfb48ee=_0x2683,_0x101d93=_0x2683,_0x14dc28=_0x2683,_0xc47a8f=_0x2683,_0x274522=_0x9240e6();while(!![]){try{const _0x5e7461=parseInt(_0x41a8a7(0x198))/0x1+parseInt(_0xfb48ee(_0x1e0fff._0x4d104d))/0x2+-parseInt(_0x41a8a7(0x122))/0x3*(-parseInt(_0x41a8a7(0x18d))/0x4)+-parseInt(_0x101d93(_0x1e0fff._0xdb28a5))/0x5+-parseInt(_0xfb48ee(_0x1e0fff._0x16a68b))/0x6*(parseInt(_0x14dc28(0x109))/0x7)+parseInt(_0xfb48ee(0x197))/0x8+-parseInt(_0x41a8a7(0x121))/0x9*(parseInt(_0xc47a8f(_0x1e0fff._0x5b6e48))/0xa);if(_0x5e7461===_0x2494c2)break;else _0x274522['push'](_0x274522['shift']());}catch(_0x294a5b){_0x274522['push'](_0x274522['shift']());}}}(_0x58ad,0x62906));async function loadVillages(){const _0x501a35={_0x2d2e77:0x11f,_0x235264:0x19e,_0x5cdefd:0x1cd,_0x5b39a8:0x126,_0x25f9bf:0x100,_0x1e7407:0x11e,_0x420174:0x1b9,_0xb863ce:0x1b6,_0x57dc0b:0x153,_0x55eb75:0x13d,_0x1c660c:0x1e9,_0x4c96c1:0x13e,_0x2e6291:0x181,_0x510091:0x206,_0x3f3158:0x112,_0x2deb28:0x202,_0x2c9daa:0x18c,_0x306fdb:0x15d,_0x366d2d:0x1c4},_0x4cb79e=_0x2683,_0x34b354=_0x2683,_0x2ef5be=_0x2683,_0x45878a=_0x2683,_0x44b1af=_0x2683,_0xf4e283={'\x4f\x48\x72\x74\x6e':function(_0xab5df4,_0xfd34a5){return _0xab5df4(_0xfd34a5);},'\x73\x75\x48\x65\x6d':_0x4cb79e(_0x501a35._0x2d2e77)+_0x34b354(_0x501a35._0x235264),'\x79\x4e\x6e\x49\x4a':_0x4cb79e(_0x501a35._0x5cdefd)+_0x45878a(0x1ff)+_0x34b354(0x1a8)+_0x45878a(_0x501a35._0x5b39a8)+_0x4cb79e(_0x501a35._0x25f9bf)};try{const _0x1dd080=await _0xf4e283[_0x34b354(_0x501a35._0x1e7407)](fetch,_0xf4e283[_0x2ef5be(0x1eb)]);if(!_0x1dd080['\x6f\x6b'])throw new Error(_0x44b1af(_0x501a35._0x420174)+_0x34b354(_0x501a35._0xb863ce)+_0x2ef5be(_0x501a35._0x57dc0b)+_0x44b1af(0x194)+'\x20'+_0x1dd080[_0x4cb79e(0x19a)]);if(villages=await _0x1dd080[_0x34b354(_0x501a35._0x55eb75)](),!Array[_0x4cb79e(_0x501a35._0x1c660c)](villages))throw new Error(_0x2ef5be(0x11f)+_0x45878a(0x134)+_0x2ef5be(0x192)+_0x45878a(_0x501a35._0x4c96c1)+_0x4cb79e(_0x501a35._0x2e6291));console[_0x44b1af(_0x501a35._0x510091)](_0x34b354(_0x501a35._0x3f3158)+villages[_0x44b1af(0x13a)]+(_0x4cb79e(_0x501a35._0x2deb28)+_0x45878a(0x137)+'\x2e'));}catch(_0x2676e5){throw console[_0x44b1af(0x14e)](_0x2676e5),status[_0x45878a(_0x501a35._0x2c9daa)+_0x2ef5be(_0x501a35._0x306fdb)]=_0xf4e283[_0x45878a(_0x501a35._0x366d2d)],_0x2676e5;}}function _0x58ad(){const _0x1aaf44=['\x43\x32\x6e\x56\x43\x4d\x75','\x79\x4e\x4b\x47\x76\x4b\x4c\x65\x73\x66\x43','\x75\x32\x48\x56\x44\x32\x4c\x55\x7a\x59\x61','\x79\x73\x34\x47\x71\x77\x6e\x4a\x7a\x78\x6d','\x45\x73\x62\x59\x7a\x78\x6e\x56\x44\x78\x69','\x44\x65\x48\x32\x7a\x4e\x75','\x44\x49\x62\x4a\x42\x67\x66\x5a\x43\x5a\x30','\x69\x4e\x6a\x4c\x43\x33\x76\x53\x44\x65\x6d','\x69\x63\x61\x47','\x7a\x77\x35\x30','\x44\x67\x39\x6d\x42\x33\x44\x4c\x43\x4b\x6d','\x42\x4d\x6e\x35\x69\x67\x6e\x56\x42\x4e\x71','\x6b\x73\x57\x47\x73\x32\x76\x59\x79\x77\x57','\x69\x67\x6e\x53\x79\x78\x6e\x5a\x70\x73\x69','\x77\x76\x6e\x49\x72\x33\x65','\x42\x4d\x72\x4c\x45\x64\x30\x49\x6d\x63\x69','\x69\x63\x61\x47\x69\x61','\x44\x67\x4c\x4a\x42\x67\x75\x6b\x69\x63\x61','\x42\x67\x76\x48\x43\x33\x71\x47\x70\x68\x6d','\x69\x68\x7a\x50\x42\x67\x58\x48\x7a\x32\x75','\x69\x63\x61\x47\x69\x63\x62\x74\x7a\x77\x65','\x70\x63\x39\x48\x43\x4e\x72\x50\x79\x32\x57','\x41\x68\x6a\x4c\x7a\x47','\x41\x4d\x39\x50\x42\x47','\x6b\x59\x4b\x52\x6a\x61','\x79\x32\x58\x56\x43\x32\x76\x5a\x44\x61','\x69\x4a\x34\x6b\x69\x63\x61\x47\x69\x63\x61','\x74\x4c\x7a\x54\x7a\x32\x57','\x6f\x4d\x6a\x56\x42\x67\x71\x37','\x44\x68\x72\x56\x42\x47','\x42\x4e\x72\x63\x45\x75\x4c\x4b','\x71\x76\x44\x4f\x44\x66\x47','\x76\x65\x44\x71\x41\x32\x4b','\x78\x63\x71\x4d','\x42\x4e\x72\x4c\x43\x49\x62\x48\x44\x63\x61','\x75\x67\x58\x4c\x79\x78\x6e\x4c\x69\x68\x71','\x70\x68\x6e\x30\x43\x4d\x39\x55\x7a\x5a\x34','\x79\x32\x39\x4b\x7a\x73\x61','\x63\x49\x61\x47\x69\x63\x61\x47\x69\x64\x57','\x43\x32\x39\x59\x44\x61','\x72\x77\x35\x30\x7a\x78\x69','\x43\x4d\x76\x5a\x44\x77\x58\x30\x43\x57','\x44\x4d\x4c\x4a\x7a\x78\x6d\x53\x69\x67\x75','\x41\x76\x66\x74\x42\x30\x65','\x42\x67\x31\x66\x7a\x30\x30','\x79\x78\x6a\x59\x79\x78\x4b\x55','\x6c\x59\x69\x6b\x69\x63\x61\x47\x69\x64\x34','\x44\x68\x6a\x56\x42\x4d\x43\x2b\x6d\x59\x61','\x69\x63\x61\x47\x69\x67\x6e\x53\x79\x78\x6d','\x79\x78\x6e\x4c','\x71\x78\x72\x77\x72\x4d\x47','\x69\x67\x72\x48\x44\x67\x65\x54\x44\x78\x69','\x44\x63\x64\x49\x47\x6b\x69\x6b\x69\x63\x61\x47\x69\x61','\x41\x33\x48\x79\x45\x68\x4b','\x79\x77\x72\x4b\x72\x78\x7a\x4c\x42\x4e\x71','\x7a\x73\x62\x57\x42\x33\x6a\x30\x79\x77\x57','\x44\x67\x76\x34\x44\x65\x6e\x56\x42\x4e\x71','\x6e\x5a\x47\x59\x6e\x5a\x71\x34\x72\x68\x6a\x63\x73\x78\x48\x75','\x45\x77\x31\x4c\x42\x4e\x71\x47\x42\x33\x61','\x6c\x32\x47\x59\x70\x47\x4f\x6b\x69\x63\x61','\x69\x63\x61\x47\x69\x68\x72\x48\x79\x4d\x4b','\x71\x75\x66\x6f','\x69\x67\x6e\x56\x42\x4e\x72\x48\x41\x77\x34','\x7a\x32\x76\x30','\x42\x32\x34\x36\x69\x65\x48\x75\x76\x66\x61','\x63\x49\x61\x47\x69\x63\x61\x38\x7a\x67\x4b','\x42\x77\x66\x57','\x6d\x5a\x71\x58\x6e\x4a\x43\x58\x6d\x4d\x44\x4e\x75\x4b\x6a\x6d\x41\x71','\x6f\x64\x47\x34\x6d\x5a\x6a\x5a\x41\x66\x48\x7a\x73\x31\x61','\x44\x67\x65\x49\x70\x47\x4f\x47\x69\x63\x61','\x43\x33\x72\x48\x44\x68\x76\x5a','\x42\x78\x62\x48\x43\x4d\x75','\x42\x67\x39\x4a\x79\x77\x58\x4c\x71\x32\x38','\x42\x77\x76\x55\x44\x63\x62\x5a\x7a\x78\x69','\x43\x32\x39\x55','\x43\x4d\x54\x4c\x44\x68\x62\x53\x79\x77\x6d','\x43\x32\x58\x50\x79\x32\x75','\x43\x4d\x76\x57\x42\x67\x66\x4a\x7a\x71','\x74\x67\x4c\x5a\x44\x67\x76\x55\x7a\x78\x69','\x43\x4e\x4b\x47\x79\x77\x44\x48\x41\x77\x34','\x75\x78\x66\x33\x77\x75\x4b','\x72\x67\x58\x50\x45\x78\x69','\x69\x67\x58\x48\x44\x67\x76\x59\x6c\x47','\x7a\x32\x76\x5a\x69\x67\x7a\x56\x44\x77\x34','\x7a\x78\x6a\x48\x42\x67\x65\x47\x44\x4d\x4b','\x74\x4d\x38\x47\x42\x77\x66\x30\x79\x32\x47','\x79\x32\x58\x48\x43\x33\x6d\x39\x69\x4e\x69','\x6c\x4e\x6a\x4c\x43\x33\x76\x53\x44\x65\x4b','\x44\x63\x57\x47\x73\x32\x76\x59\x79\x77\x57','\x6d\x74\x61\x31\x6f\x74\x47\x33\x6d\x4e\x76\x35\x79\x78\x6a\x75\x44\x71','\x79\x76\x7a\x76\x42\x66\x4b','\x43\x67\x39\x59\x44\x68\x76\x55\x41\x78\x71','\x44\x67\x66\x59\x7a\x32\x76\x30','\x74\x4e\x6e\x30\x76\x30\x71','\x69\x67\x6a\x35\x69\x67\x35\x48\x42\x77\x75','\x73\x76\x66\x58\x75\x65\x47','\x7a\x32\x76\x5a','\x7a\x68\x76\x4a\x79\x78\x72\x50\x42\x32\x34','\x42\x59\x62\x53\x42\x32\x66\x4b\x69\x67\x53','\x44\x67\x76\x4b\x69\x67\x4c\x55\x69\x61','\x41\x32\x76\x35','\x72\x4d\x66\x50\x42\x67\x76\x4b\x69\x68\x71','\x6d\x74\x48\x57\x45\x64\x54\x4d\x42\x32\x34','\x76\x67\x4c\x30\x42\x67\x75\x49\x70\x47\x4f','\x79\x78\x62\x57\x42\x68\x4b','\x43\x31\x6e\x79\x44\x4c\x79','\x69\x67\x7a\x56\x43\x49\x61','\x43\x33\x72\x48\x44\x68\x76\x5a\x71\x78\x69','\x79\x77\x6e\x30\x43\x59\x57\x47\x42\x77\x65','\x7a\x68\x6a\x4d\x41\x77\x4b','\x69\x63\x61\x47\x69\x63\x61\x38\x43\x63\x61','\x74\x4b\x7a\x6c\x72\x61','\x45\x75\x35\x55\x73\x75\x4f','\x42\x67\x65\x47\x44\x4d\x4c\x53\x42\x67\x65','\x72\x66\x6a\x68\x75\x67\x53','\x69\x63\x61\x47\x69\x64\x58\x4b\x41\x78\x79','\x7a\x77\x31\x57\x44\x68\x4c\x74\x44\x67\x65','\x6b\x63\x47\x4f\x6c\x49\x53\x50\x6b\x59\x4b','\x43\x5a\x30\x49\x43\x4d\x76\x5a\x44\x77\x57','\x41\x77\x35\x4e\x69\x65\x54\x4c\x43\x4d\x65','\x71\x76\x44\x5a\x75\x33\x69','\x76\x77\x35\x48\x79\x4d\x58\x4c\x69\x68\x71','\x70\x63\x39\x54\x79\x78\x6a\x52\x70\x47','\x69\x65\x31\x48\x42\x4d\x72\x48\x42\x63\x61','\x42\x4d\x75\x47\x43\x67\x58\x48\x79\x32\x75','\x41\x64\x69\x47\x79\x32\x58\x48\x43\x33\x6d','\x79\x77\x31\x79\x42\x31\x75','\x77\x4b\x44\x4a\x44\x4b\x75','\x74\x67\x7a\x32\x7a\x4c\x65','\x69\x65\x72\x50\x43\x33\x72\x59\x41\x77\x6d','\x44\x68\x6a\x50\x42\x71','\x69\x63\x61\x47\x69\x65\x54\x4c\x43\x4d\x65','\x7a\x32\x76\x30\x72\x77\x58\x4c\x42\x77\x75','\x70\x63\x39\x5a\x44\x68\x6a\x56\x42\x4d\x43','\x75\x33\x72\x59\x41\x77\x35\x4e','\x7a\x67\x66\x30\x79\x78\x6e\x4c\x44\x61','\x43\x68\x6a\x4c\x44\x4d\x76\x55\x44\x65\x71','\x75\x32\x76\x48\x43\x4d\x6e\x4f\x69\x64\x57','\x42\x4e\x71\x54\x43\x32\x4c\x36\x7a\x74\x4f','\x79\x32\x76\x5a\x69\x67\x4c\x55\x69\x67\x38','\x6a\x77\x6e\x6c\x72\x76\x6a\x62\x74\x65\x65','\x79\x32\x48\x48\x43\x4d\x66\x4a\x44\x67\x75','\x42\x4d\x43\x2b\x6c\x47','\x79\x77\x44\x6a\x7a\x4c\x79','\x42\x4d\x39\x59\x42\x77\x66\x53\x41\x78\x4f','\x73\x68\x6e\x75\x41\x76\x65','\x70\x49\x62\x6c\x7a\x78\x6a\x48\x42\x67\x65','\x63\x49\x61\x47','\x63\x49\x61\x47\x69\x63\x61\x47\x69\x68\x69','\x41\x78\x6e\x62\x43\x4e\x6a\x48\x45\x71','\x41\x77\x35\x55\x7a\x78\x6a\x69\x76\x65\x30','\x43\x33\x76\x69\x7a\x77\x30','\x6c\x33\x61\x2b\x63\x49\x61\x47\x69\x63\x61','\x44\x67\x66\x49\x79\x78\x6e\x4c\x6c\x49\x61','\x41\x77\x58\x53\x79\x77\x44\x4c\x69\x67\x71','\x41\x77\x76\x5a\x69\x67\x66\x55\x7a\x63\x61','\x69\x63\x61\x47\x69\x63\x61','\x43\x32\x76\x48\x43\x4d\x6e\x4f\x71\x4e\x75','\x43\x33\x72\x59\x42\x32\x35\x4e\x70\x47','\x75\x4d\x72\x75\x75\x67\x34','\x43\x33\x76\x49\x42\x77\x4c\x30','\x43\x4e\x6d\x38\x6c\x33\x6e\x30\x43\x4d\x38','\x79\x4d\x4c\x55\x7a\x61','\x69\x63\x61\x47\x69\x63\x61\x47\x69\x63\x61','\x6c\x49\x62\x65\x41\x77\x44\x50\x44\x67\x65','\x41\x67\x4c\x4b\x7a\x67\x76\x55','\x69\x67\x4c\x5a\x69\x67\x58\x56\x79\x32\x65','\x75\x30\x31\x74\x45\x4b\x34','\x44\x67\x39\x59','\x75\x67\x39\x33\x7a\x78\x6a\x4c\x7a\x63\x61','\x79\x32\x39\x53\x42\x33\x69\x36\x69\x5a\x61','\x42\x59\x62\x53\x42\x32\x66\x4b\x69\x65\x53','\x44\x65\x4c\x30\x7a\x77\x30\x47\x7a\x4d\x65','\x43\x33\x72\x48\x43\x4e\x72\x5a\x76\x32\x4b','\x69\x65\x54\x4c\x43\x4d\x66\x53\x79\x73\x61','\x43\x4d\x76\x5a\x44\x77\x58\x30\x74\x77\x75','\x76\x30\x76\x58\x75\x78\x71','\x73\x32\x76\x59\x79\x77\x58\x48\x69\x68\x79','\x42\x67\x39\x4e','\x63\x49\x61\x47\x69\x63\x61\x38\x79\x78\x69','\x43\x67\x44\x41\x76\x4e\x65','\x44\x67\x66\x49\x79\x78\x6e\x4c\x6c\x47','\x70\x63\x39\x4b\x41\x78\x79\x2b\x63\x47\x4f','\x7a\x73\x57\x47\x7a\x77\x31\x57\x42\x67\x38','\x69\x66\x7a\x6a\x74\x65\x58\x62\x72\x30\x75','\x42\x64\x30\x49\x6c\x57','\x69\x65\x31\x48\x42\x4d\x72\x48\x42\x63\x57','\x44\x67\x39\x6d\x42\x32\x6e\x48\x42\x67\x75','\x42\x32\x72\x4c\x6c\x47','\x69\x67\x39\x59\x69\x68\x62\x50\x42\x4d\x6d','\x6e\x30\x4c\x30\x42\x4d\x39\x77\x45\x47','\x41\x32\x76\x35\x7a\x67\x39\x33\x42\x47','\x42\x63\x62\x32\x41\x77\x58\x53\x79\x77\x43','\x69\x63\x61\x47\x69\x63\x62\x71\x41\x77\x34','\x7a\x4a\x48\x48\x6e\x77\x79\x37\x7a\x4d\x38','\x79\x32\x39\x55\x43\x33\x72\x59\x44\x77\x6d','\x6c\x63\x62\x4c\x42\x77\x76\x59\x7a\x32\x75','\x44\x67\x76\x54','\x45\x4d\x54\x30\x42\x75\x79','\x74\x67\x39\x48\x7a\x67\x76\x4b\x69\x61','\x7a\x67\x4c\x5a\x79\x77\x6a\x53\x7a\x77\x71','\x44\x4d\x66\x53\x44\x77\x75','\x44\x63\x31\x33\x7a\x77\x4c\x4e\x41\x68\x71','\x74\x67\x39\x48\x7a\x67\x4c\x55\x7a\x59\x61','\x43\x32\x76\x48\x43\x4d\x6e\x4f\x73\x77\x34','\x43\x68\x76\x30','\x72\x4e\x66\x54\x73\x77\x53','\x72\x67\x6a\x48\x7a\x30\x75','\x72\x33\x4c\x4c\x76\x65\x38','\x41\x77\x35\x4b\x7a\x78\x48\x70\x7a\x47','\x41\x59\x69\x6b\x69\x63\x61\x47\x69\x63\x61','\x74\x30\x48\x59\x44\x67\x34','\x41\x32\x76\x59\x79\x77\x58\x48\x6c\x4d\x4f','\x7a\x4d\x39\x4a\x44\x78\x6d','\x6e\x64\x76\x78\x41\x30\x44\x63\x75\x67\x79','\x6f\x77\x39\x54\x45\x67\x48\x34\x79\x71','\x42\x67\x39\x4a\x79\x78\x72\x50\x42\x32\x34','\x44\x78\x6a\x53','\x41\x77\x35\x4a\x42\x68\x76\x4b\x7a\x78\x6d','\x42\x67\x58\x48\x7a\x32\x75\x47\x7a\x67\x65','\x72\x75\x31\x53\x41\x32\x79','\x41\x31\x7a\x4b\x73\x4c\x61','\x70\x49\x62\x54\x79\x78\x72\x4a\x41\x67\x4b','\x7a\x74\x34\x6b\x69\x63\x61','\x45\x75\x44\x58\x72\x4b\x4b','\x79\x73\x57\x47\x73\x77\x35\x4b\x41\x77\x65','\x79\x78\x72\x48\x79\x4d\x66\x5a\x7a\x73\x34','\x74\x78\x50\x57\x79\x4b\x79','\x7a\x77\x7a\x48\x44\x77\x58\x30','\x71\x32\x66\x57\x74\x67\x79','\x6c\x32\x72\x50\x44\x4a\x34\x6b\x63\x49\x61','\x34\x4f\x63\x49\x63\x49\x61\x47\x69\x63\x61\x47\x69\x61','\x70\x67\x31\x48\x43\x4d\x53\x2b\x6a\x64\x65','\x43\x32\x39\x55\x69\x67\x31\x31\x43\x33\x71','\x6d\x74\x4b\x31\x6f\x74\x43\x35\x6f\x65\x66\x7a\x75\x31\x72\x66\x42\x71','\x79\x32\x39\x54\x42\x78\x76\x55\x41\x78\x71','\x44\x4d\x4c\x53\x42\x67\x66\x4e\x7a\x78\x6d','\x42\x33\x76\x55\x44\x63\x69\x2b\x63\x49\x61','\x43\x32\x76\x48\x43\x4d\x6e\x4f','\x42\x67\x76\x55\x7a\x33\x72\x4f','\x43\x32\x76\x48\x43\x4d\x6e\x4f\x72\x4d\x38','\x7a\x78\x6e\x31\x42\x68\x72\x65\x7a\x78\x6d','\x41\x4e\x6e\x56\x42\x47','\x69\x67\x65\x47\x73\x4c\x6e\x70\x74\x49\x61','\x43\x4d\x6e\x4f\x69\x66\x6a\x4c\x43\x33\x75','\x79\x32\x58\x50\x79\x32\x53','\x79\x33\x6a\x50\x43\x68\x72\x50\x42\x32\x34','\x69\x68\x6a\x4c\x79\x32\x39\x59\x7a\x68\x6d','\x42\x67\x39\x48\x7a\x61','\x7a\x4d\x4c\x53\x44\x67\x76\x59','\x6d\x5a\x79\x33\x6e\x74\x4b\x32\x6d\x67\x44\x4d\x42\x4b\x31\x68\x77\x71','\x44\x67\x39\x74\x44\x68\x6a\x50\x42\x4d\x43','\x74\x32\x39\x56\x75\x78\x47','\x42\x68\x72\x5a\x63\x49\x61\x47\x69\x63\x61','\x70\x73\x6a\x59\x7a\x78\x6e\x31\x42\x68\x71','\x7a\x67\x76\x6a\x42\x49\x69\x6b\x69\x63\x61','\x43\x59\x62\x4e\x42\x33\x7a\x4c\x43\x4d\x34','\x42\x32\x58\x4c\x70\x73\x6a\x53\x41\x77\x34','\x6d\x5a\x6d\x30\x6e\x5a\x75\x57\x44\x4d\x7a\x50\x77\x4b\x35\x4b','\x7a\x78\x6a\x59\x42\x33\x69','\x42\x67\x65\x47\x34\x4f\x63\x49\x63\x49\x61\x47\x69\x61','\x41\x33\x72\x36\x42\x75\x4b','\x75\x67\x58\x4c\x79\x78\x6e\x4c\x69\x67\x75','\x42\x4d\x43\x47\x44\x4d\x4c\x53\x42\x67\x65','\x7a\x78\x6a\x48\x42\x67\x65\x55\x41\x4e\x6d'];_0x58ad=function(){return _0x1aaf44;};return _0x58ad();}function folderName(_0x241cab,_0x3356f4){const _0x4cc59b={_0x5e4a21:0x1d4,_0x59851e:0x1c3,_0x1f261f:0x1f3,_0x2cb254:0x15e,_0x5a1c45:0x185,_0x58f62b:0x1e4,_0x47202e:0x1d4},_0x240f36=_0x2683,_0x7dbfa8=_0x2683,_0x47d2d7=_0x2683,_0x3045a0=_0x2683,_0x313e07=_0x2683,_0x5191e0={};_0x5191e0[_0x240f36(0x1f3)]=function(_0x414e38,_0x4553ca){return _0x414e38+_0x4553ca;},_0x5191e0[_0x7dbfa8(_0x4cc59b._0x5e4a21)]=_0x240f36(_0x4cc59b._0x59851e);const _0x51f4cb=_0x5191e0;return _0x51f4cb[_0x240f36(_0x4cc59b._0x1f261f)](_0x241cab[_0x313e07(_0x4cc59b._0x2cb254)+_0x7dbfa8(_0x4cc59b._0x5a1c45)]()[_0x240f36(_0x4cc59b._0x58f62b)+'\x65'](_0x51f4cb[_0x7dbfa8(_0x4cc59b._0x47202e)])[_0x3045a0(0x1a1)](/[^\w]/g,''),_0x3356f4);}function description(_0xf53692,_0x1a67a0,_0x528782,_0x10e268){const _0x1dc6df={_0x325620:0x167,_0x2b6135:0x1fa,_0x2e6308:0x1b7,_0x111b09:0x1d5,_0x3f9d17:0x1ac,_0x429c7e:0x12c,_0x510a38:0x1f8,_0x23594c:0x10b,_0x33a3ef:0x1be,_0x364918:0x160,_0x661427:0x157,_0x3c644b:0x19d,_0x10386c:0x17e,_0xc23dc5:0x1b5,_0x150911:0x10f,_0x376c97:0x15f,_0xd6ac3f:0x1c0,_0x45bfc8:0x19f,_0x2a47bd:0x102,_0x4a77a5:0x18e,_0x1d1d16:0x1af,_0x244e38:0x1ef,_0x407d86:0x1df,_0x45ae83:0x1d0},_0x5d19c3=_0x2683,_0x15e6e2=_0x2683,_0x1f5928=_0x2683,_0x4b77b8=_0x2683,_0x565770=_0x2683;return _0xf53692+(_0x5d19c3(_0x1dc6df._0x325620)+_0x5d19c3(_0x1dc6df._0x2b6135)+_0x1f5928(_0x1dc6df._0x2e6308))+_0x528782+(_0x1f5928(0x105)+'\x20')+_0x10e268+(_0x1f5928(_0x1dc6df._0x111b09)+_0x565770(_0x1dc6df._0x3f9d17)+_0x5d19c3(_0x1dc6df._0x429c7e)+_0x4b77b8(_0x1dc6df._0x510a38)+_0x5d19c3(_0x1dc6df._0x23594c)+_0x4b77b8(0x18b)+_0x565770(_0x1dc6df._0x33a3ef))+_0xf53692+'\x20\x28'+_0x1a67a0+(_0x15e6e2(_0x1dc6df._0x364918)+_0x15e6e2(_0x1dc6df._0x661427)+_0x565770(0x14b)+_0x1f5928(_0x1dc6df._0x3c644b)+_0x1f5928(_0x1dc6df._0x10386c)+_0x4b77b8(_0x1dc6df._0xc23dc5)+_0x1f5928(_0x1dc6df._0x150911)+_0x15e6e2(_0x1dc6df._0x376c97)+_0x4b77b8(_0x1dc6df._0xd6ac3f)+_0x5d19c3(_0x1dc6df._0x45bfc8)+_0x565770(_0x1dc6df._0x2a47bd)+_0x565770(_0x1dc6df._0x4a77a5)+_0x5d19c3(_0x1dc6df._0x1d1d16)+_0x4b77b8(_0x1dc6df._0x244e38)+_0x1f5928(0x136)+_0x4b77b8(0x158)+_0x1f5928(_0x1dc6df._0x407d86)+_0x5d19c3(_0x1dc6df._0x45ae83)+'\x2e');}function score(_0x327fba,_0x5a7453){const _0x5ede00={_0x4eca98:0x1b1,_0x20d920:0x15e,_0x53c733:0x1a5,_0x1a7ba9:0x201,_0x23adf2:0x125,_0x34a1d2:0x125},_0x124316=_0x2683,_0x25addc=_0x2683,_0x28bbe3=_0x2683,_0x20777d=_0x2683,_0x4bd6c7=_0x2683,_0x3eb9ad={'\x4e\x73\x74\x57\x44':function(_0x31fbc4,_0x48056a){return _0x31fbc4(_0x48056a);},'\x44\x6c\x69\x79\x72':function(_0x435a79,_0x5a0952){return _0x435a79===_0x5a0952;}},_0x11f805=_0x3eb9ad[_0x124316(_0x5ede00._0x4eca98)](String,_0x327fba['\x6e']||'')[_0x25addc(_0x5ede00._0x20d920)+_0x25addc(0x185)](),_0x593f5a=_0x3eb9ad[_0x28bbe3(0x1b1)](String,_0x327fba['\x70']||'');return _0x3eb9ad[_0x4bd6c7(_0x5ede00._0x53c733)](_0x11f805,_0x5a7453)?0x3e8:_0x11f805[_0x4bd6c7(_0x5ede00._0x1a7ba9)+'\x74\x68'](_0x5a7453)?0x320:_0x11f805[_0x25addc(_0x5ede00._0x23adf2)](_0x5a7453)?0x258:_0x593f5a[_0x25addc(0x201)+'\x74\x68'](_0x5a7453)?0x190:_0x593f5a[_0x20777d(_0x5ede00._0x34a1d2)](_0x5a7453)?0xc8:0x0;}function searchVillages(_0x162ab4){const _0x5424f1={_0x12293c:0x110,_0x5850aa:0x162,_0x1d4f69:0x204,_0x8d3997:0x176,_0x1c0a27:0x166,_0x36727f:0x183,_0x34d946:0x1e1,_0x156fa5:0x1e2,_0x331cff:0x1d6,_0x28a3cc:0x15e,_0x248006:0x1b3,_0x1691eb:0x13a,_0x3602e9:0x127,_0x1d808a:0x1f9,_0x53a38c:0x1f9,_0x5377fd:0x147},_0x4a1a0b={_0x17ba93:0x150,_0x48fc93:0x196,_0x2c93d5:0x144,_0x379797:0x1a0,_0x5802c7:0x1b0,_0x11abaa:0x16d,_0x4bdf3e:0x123,_0x225157:0x16a,_0x3c8c7a:0x1db},_0x255198=_0x2683,_0xc907df=_0x2683,_0xd13657=_0x2683,_0x37ecf2=_0x2683,_0x97072f=_0x2683,_0x778e0c={'\x5a\x47\x63\x76\x45':_0x255198(0x1ab)+_0xc907df(_0x5424f1._0x12293c),'\x6b\x74\x7a\x6d\x49':_0xd13657(_0x5424f1._0x5850aa),'\x54\x47\x50\x6b\x69':_0xd13657(_0x5424f1._0x1d4f69),'\x49\x51\x71\x50\x48':function(_0x3faf0,_0x1e8192){return _0x3faf0<_0x1e8192;},'\x45\x4d\x6c\x6b\x66':_0x255198(0x151)+_0x37ecf2(_0x5424f1._0x8d3997)+_0xd13657(_0x5424f1._0x1c0a27)+_0xc907df(_0x5424f1._0x36727f)+_0xd13657(_0x5424f1._0x34d946)+_0x255198(0x1f5)+_0x37ecf2(_0x5424f1._0x156fa5),'\x4f\x6f\x6f\x51\x78':function(_0xf634af,_0x5f40bd){return _0xf634af(_0x5f40bd);}},_0x35592f=_0x162ab4[_0xc907df(_0x5424f1._0x331cff)]()[_0x255198(_0x5424f1._0x28a3cc)+_0x97072f(0x185)]();if(_0x778e0c[_0x97072f(_0x5424f1._0x248006)](_0x35592f[_0xc907df(_0x5424f1._0x1691eb)],0x3))return status[_0x97072f(0x1ea)+'\x4c']=_0x778e0c[_0x37ecf2(_0x5424f1._0x3602e9)],results[_0x255198(0x1f9)]=!0x0,void(empty[_0x255198(_0x5424f1._0x1d808a)]=!0x0);results[_0xd13657(_0x5424f1._0x1d808a)]=!0x0,empty[_0x97072f(_0x5424f1._0x53a38c)]=!0x0,_0x778e0c[_0xc907df(_0x5424f1._0x5377fd)](requestAnimationFrame,()=>{const _0x4fabbf=_0xd13657,_0x7399c0=_0xd13657,_0x45f9a6=_0xd13657,_0x2b42be=_0xd13657,_0xb98a2a=_0xd13657;if(_0x778e0c[_0x4fabbf(_0x4a1a0b._0x17ba93)]!==_0x778e0c[_0x4fabbf(0x174)])renderResults(villages[_0x7399c0(_0x4a1a0b._0x48fc93)](_0x5c16e5=>({..._0x5c16e5,'\x73\x63\x6f\x72\x65':score(_0x5c16e5,_0x35592f)}))[_0x7399c0(_0x4a1a0b._0x2c93d5)](_0x5c4dfd=>_0x5c4dfd[_0xb98a2a(0x154)]>0x0)[_0x7399c0(0x17b)]((_0x666ed6,_0xb9bee9)=>_0xb9bee9[_0xb98a2a(0x154)]-_0x666ed6[_0x45f9a6(0x154)]||String(_0x666ed6['\x6e']||'')[_0x7399c0(0x19c)+_0xb98a2a(0x19b)](String(_0xb9bee9['\x6e']||'')))[_0x2b42be(_0x4a1a0b._0x379797)](0x0,0x32),_0x35592f);else{const _0x8796b=_0x1c7a99[_0x45f9a6(_0x4a1a0b._0x5802c7)][_0x45f9a6(_0x4a1a0b._0x11abaa)](_0x778e0c[_0x4fabbf(0x1d3)]);_0x8796b&&(_0x6a592[_0x45f9a6(_0x4a1a0b._0x4bdf3e)][_0xb98a2a(_0x4a1a0b._0x225157)]=_0x8796b[_0x7399c0(_0x4a1a0b._0x3c8c7a)][_0x4fabbf(0x124)]);}});}function highlight(_0x1dd224,_0x2b3cd8){const _0x657a0={_0x3553a1:0x133,_0x305c48:0x1ce,_0x26295b:0x12b,_0x5f520b:0x1a1,_0x28ca7e:0x1cc},_0xd716f9=_0x2683,_0x5d6a4a=_0x2683,_0x3ca3ff=_0x2683,_0x4998ea=_0x2683,_0x4e5aa7=_0x2683,_0xadc816={'\x44\x52\x47\x50\x6b':function(_0x44b38c,_0x54834b){return _0x44b38c(_0x54834b);},'\x79\x47\x71\x46\x49':function(_0x44cbbf,_0x2ca570){return _0x44cbbf??_0x2ca570;},'\x41\x57\x73\x53\x72':_0xd716f9(0x175),'\x41\x57\x68\x74\x58':_0x5d6a4a(_0x657a0._0x3553a1)+_0x5d6a4a(_0x657a0._0x305c48)},_0x2a19de=_0xadc816[_0x4998ea(0x1c6)](String,_0xadc816[_0x4e5aa7(_0x657a0._0x26295b)](_0x1dd224,''));if(!_0x2b3cd8)return _0x2a19de;const _0x4c7553=_0x2b3cd8[_0x4e5aa7(_0x657a0._0x5f520b)](/[.*+?^${}()|[\]\\]/g,_0xadc816[_0x3ca3ff(_0x657a0._0x28ca7e)]);return _0x2a19de[_0x4998ea(0x1a1)](new RegExp('\x28'+_0x4c7553+'\x29','\x69\x67'),_0xadc816[_0x5d6a4a(0x173)]);}function createResult(_0xcc9d62,_0x264201){const _0x298de8={_0x36f361:0x12e,_0xc3c960:0x180,_0x9bd871:0x11b,_0x404b7f:0xfe,_0x189e08:0x165,_0x18be6b:0x184,_0x4fee9c:0x1ca,_0x4b037f:0x200,_0x2562d1:0x14a,_0x3e32d2:0x190,_0x1848f3:0x163,_0x191802:0x1e8,_0x4c0a73:0x11d,_0x16759a:0x187,_0x1e5e9d:0x189,_0x43c7f2:0x182,_0x4d64d1:0x17a,_0x5a02e3:0x1d1,_0x130f7d:0x149,_0x21e70c:0x1f7,_0x27f86b:0x17a,_0x147187:0x18f,_0x45d316:0x203,_0x5ee687:0x199,_0xfd5772:0x1f0,_0x475626:0x1cf,_0x441e8f:0x188,_0x2cb588:0x1d7,_0x72528f:0x14f,_0x201e26:0x10c,_0x57aebb:0x17a,_0x2b6b0f:0x131,_0x314838:0x13c,_0x55bd67:0x16e,_0xa78266:0x15c,_0x20f4a2:0x1ec,_0x32c3ff:0x169,_0x4a8f1d:0x12a},_0xb87051=_0x2683,_0x4b2b0f=_0x2683,_0x33840c=_0x2683,_0x4b173b=_0x2683,_0x16faf3=_0x2683,_0x2edbb4={'\x4d\x7a\x70\x62\x46':function(_0x288a7b,_0x43fb32){return _0x288a7b(_0x43fb32);},'\x6c\x6d\x45\x67\x4d':function(_0x361a88,_0x1fe941){return _0x361a88(_0x1fe941);},'\x47\x79\x65\x54\x4f':function(_0x4f5f66,_0x2fab1b){return _0x4f5f66(_0x2fab1b);},'\x6b\x78\x58\x78\x79':function(_0x20b9bb,_0x490868,_0x29c52a){return _0x20b9bb(_0x490868,_0x29c52a);}},_0x40d5c2=String(_0xcc9d62['\x6e']||''),_0x5f4238=_0x2edbb4[_0xb87051(_0x298de8._0x36f361)](String,_0xcc9d62['\x70']||''),_0x53889c=_0x2edbb4[_0xb87051(_0x298de8._0xc3c960)](String,_0xcc9d62['\x6d']||''),_0x322a70=_0x2edbb4[_0x4b2b0f(_0x298de8._0x9bd871)](String,_0xcc9d62['\x64']||'');return _0x4b2b0f(_0x298de8._0x404b7f)+_0x4b173b(_0x298de8._0x189e08)+_0x4b173b(_0x298de8._0x18be6b)+_0x16faf3(_0x298de8._0x4fee9c)+_0x4b2b0f(_0x298de8._0x4b037f)+_0x4b2b0f(_0x298de8._0x2562d1)+_0x4b173b(_0x298de8._0x3e32d2)+_0x4b2b0f(_0x298de8._0x1848f3)+_0x4b173b(_0x298de8._0x191802)+_0x16faf3(0x14c)+_0x16faf3(_0x298de8._0x4c0a73)+_0x33840c(_0x298de8._0x16759a)+_0x4b2b0f(0x104)+_0x2edbb4[_0x4b2b0f(_0x298de8._0x1e5e9d)](folderName,_0x40d5c2,_0x5f4238)+(_0x33840c(_0x298de8._0x43c7f2)+_0x4b2b0f(_0x298de8._0x4d64d1)+_0x16faf3(_0x298de8._0x5a02e3)+_0xb87051(_0x298de8._0x130f7d)+_0x4b2b0f(0x1bb)+_0x4b2b0f(_0x298de8._0x21e70c))+highlight(_0x40d5c2,_0x264201)+(_0xb87051(_0x298de8._0x27f86b)+_0x4b173b(_0x298de8._0x147187)+_0x4b173b(0x1c7)+_0x33840c(0x161)+_0xb87051(_0x298de8._0x45d316)+_0xb87051(_0x298de8._0x5ee687)+_0xb87051(_0x298de8._0xfd5772))+_0x53889c+(_0x16faf3(_0x298de8._0x475626)+_0x4b173b(0x132)+'\x20\x20')+_0x322a70+(_0xb87051(0x1d5)+_0x4b173b(_0x298de8._0x441e8f)+_0x4b2b0f(_0x298de8._0x2cb588)+_0x4b173b(_0x298de8._0x72528f)+_0x16faf3(_0x298de8._0x201e26)+_0xb87051(0x179))+_0x5f4238+(_0xb87051(_0x298de8._0x57aebb)+_0x16faf3(_0x298de8._0x2b6b0f)+_0xb87051(0x1c2)+_0x4b2b0f(0x1aa)+_0x4b173b(_0x298de8._0x314838)+_0x4b2b0f(0x141)+_0x4b2b0f(_0x298de8._0x55bd67)+_0x4b173b(_0x298de8._0xa78266))+description(_0x40d5c2,_0x5f4238,_0x53889c,_0x322a70)+(_0x4b2b0f(_0x298de8._0x57aebb)+_0x4b2b0f(_0x298de8._0x20f4a2)+_0xb87051(_0x298de8._0x32c3ff)+_0x16faf3(_0x298de8._0x4a8f1d));}function renderResults(_0x503eb1,_0x358042){const _0x5da1b6={_0x1cffd4:0x1e5,_0x4c2fb4:0x1c1,_0xf48298:0x1a9,_0x4e895a:0x1cb,_0x176907:0x1c5,_0x3b943f:0x13a,_0x30528a:0x1f9,_0x1e5d98:0x18c,_0x56d696:0x15d,_0x944e30:0x156,_0x3a2b72:0x178,_0x1bf99a:0x1d9,_0x362dd3:0x129,_0x3ec265:0x152,_0x3f65e3:0x1b4,_0x557022:0x1ea,_0x600485:0x195,_0x5f0d48:0x15a,_0x50ffbb:0x15b,_0x57e0df:0x138,_0x2be3c9:0x168,_0x443688:0x13f,_0x598826:0x148,_0x4140dd:0x101,_0x471ba0:0x196,_0x23f143:0x16b,_0x4051bd:0x1e7},_0x35e8d7=_0x2683,_0x3ff3f3=_0x2683,_0x454ea8=_0x2683,_0x25156c=_0x2683,_0x3b4739=_0x2683,_0x403e89={};_0x403e89[_0x35e8d7(_0x5da1b6._0x1cffd4)]=function(_0x21a346,_0x39f88c){return _0x21a346===_0x39f88c;},_0x403e89[_0x3ff3f3(_0x5da1b6._0x4c2fb4)]=_0x454ea8(_0x5da1b6._0xf48298)+_0x3ff3f3(_0x5da1b6._0x4e895a)+_0x454ea8(_0x5da1b6._0x176907)+_0x35e8d7(0x1a7)+'\x64\x2e';const _0x3b55b3=_0x403e89;if(_0x3b55b3[_0x3ff3f3(0x1e5)](0x0,_0x503eb1[_0x3ff3f3(_0x5da1b6._0x3b943f)]))return results[_0x35e8d7(_0x5da1b6._0x30528a)]=!0x0,empty[_0x3ff3f3(0x1f9)]=!0x1,void(status[_0x3b4739(_0x5da1b6._0x1e5d98)+_0x3ff3f3(_0x5da1b6._0x56d696)]=_0x3b55b3[_0x454ea8(_0x5da1b6._0x4c2fb4)]);empty[_0x35e8d7(_0x5da1b6._0x30528a)]=!0x0,results[_0x3ff3f3(0x1f9)]=!0x1,status[_0x25156c(0x1ea)+'\x4c']=_0x3b4739(_0x5da1b6._0x944e30)+_0x3b4739(_0x5da1b6._0x3a2b72)+_0x503eb1[_0x3ff3f3(0x13a)]+(_0x35e8d7(_0x5da1b6._0x1bf99a)+_0x3b4739(_0x5da1b6._0x362dd3)+_0x3b4739(_0x5da1b6._0x3ec265)+_0x3b4739(_0x5da1b6._0x3f65e3)),results[_0x35e8d7(_0x5da1b6._0x557022)+'\x4c']=_0x3b4739(_0x5da1b6._0x600485)+_0x35e8d7(_0x5da1b6._0x5f0d48)+_0x3b4739(_0x5da1b6._0x50ffbb)+_0x3b4739(_0x5da1b6._0x57e0df)+_0x3ff3f3(_0x5da1b6._0x2be3c9)+_0x25156c(_0x5da1b6._0x443688)+_0x3b4739(_0x5da1b6._0x598826)+_0x454ea8(_0x5da1b6._0x4140dd)+_0x35e8d7(0x164)+_0x503eb1[_0x3b4739(_0x5da1b6._0x471ba0)](_0x47e789=>createResult(_0x47e789,_0x358042))[_0x454ea8(_0x5da1b6._0x23f143)]('')+_0x454ea8(_0x5da1b6._0x4051bd);}async function init(){const _0x2d9181={_0xd15e40:0x1ff,_0x295b66:0x1a8,_0x516f43:0x126,_0x41c226:0x1a6,_0x59780d:0x1c9,_0x23525c:0x16c,_0x4cd407:0x205,_0x1620e5:0x1ee,_0xbdf7db:0x12d,_0x6aaf5d:0x186,_0x46b3bc:0x1f9,_0x3c72e1:0x1f9,_0x18f31a:0x113,_0x12c359:0x15d,_0x504c01:0xff,_0x5c75b0:0x16f,_0x1050e6:0x113,_0x59b111:0x1ea,_0x403f72:0x1dd,_0x49320b:0x1f2,_0x40f672:0x106,_0x43e98a:0x1da,_0x1833b4:0x1d9,_0x5d9a1e:0x1e6,_0x53918f:0x167,_0x496223:0x142,_0x1fffbe:0x108,_0x2a73da:0x107,_0x249c62:0x120,_0x493fd9:0x18c,_0x15a909:0x130},_0x3760a8={_0x489029:0x1f6,_0x1c6a09:0x146,_0x5b27d1:0x11c,_0x1931bd:0x146,_0x2b4a4a:0x139,_0x2d2155:0x1c9,_0x48f730:0x16c,_0x45f680:0x10e,_0x5cd24b:0x1fc,_0x2c5e84:0x139,_0x39cabd:0x111},_0x3cba7f={_0x3e024e:0x1d2,_0x41eb59:0x11a,_0x6c52ba:0x113,_0x61d01a:0x113,_0x513ac6:0x18c,_0xe6dbeb:0x15d},_0x49204f=_0x2683,_0xb23a76=_0x2683,_0x40c414=_0x2683,_0x56991d=_0x2683,_0xb40da5=_0x2683,_0x48733d={'\x43\x61\x70\x4c\x66':_0x49204f(0x1cd)+_0x49204f(_0x2d9181._0xd15e40)+_0x49204f(_0x2d9181._0x295b66)+_0x56991d(_0x2d9181._0x516f43)+_0xb40da5(0x1ed)+_0x49204f(0x177)+_0xb23a76(0x1a3)+_0x56991d(_0x2d9181._0x41c226),'\x61\x6d\x58\x6f\x55':function(_0x475c4e,_0x29dfd8){return _0x475c4e!==_0x29dfd8;},'\x44\x62\x61\x67\x45':_0x49204f(0x159),'\x7a\x6b\x74\x6d\x46':_0x40c414(_0x2d9181._0x59780d)+_0x49204f(_0x2d9181._0x23525c),'\x41\x74\x56\x46\x68':function(_0x346f09){return _0x346f09();},'\x70\x67\x5a\x56\x71':_0xb40da5(0x116)+_0xb23a76(_0x2d9181._0x4cd407)+_0x40c414(_0x2d9181._0x1620e5)+_0xb40da5(_0x2d9181._0xbdf7db)+'\x2e\x2e','\x4e\x56\x6d\x67\x6c':function(_0x5ff1fb){return _0x5ff1fb();}},_0x27717e=(function(){const _0xd28655={_0x585797:0x1bc},_0x1c155d=_0x49204f,_0xf39523=_0x49204f,_0x3d4c61=_0x49204f,_0x5819e1=_0x49204f,_0x470912=_0x49204f;if(_0x48733d[_0x1c155d(_0x3cba7f._0x3e024e)](_0x48733d[_0x1c155d(_0x3cba7f._0x41eb59)],_0x48733d[_0x1c155d(0x11a)]))_0x4b30e2[_0x5819e1(_0x3cba7f._0x6c52ba)]=!0x0,_0x61b92f[_0x5819e1(_0x3cba7f._0x61d01a)]=!0x0,_0x267097[_0x470912(_0x3cba7f._0x513ac6)+_0xf39523(_0x3cba7f._0xe6dbeb)]=_0x48733d[_0x3d4c61(0x130)];else{let _0xfd259f=!![];return function(_0x2ae396,_0x2f2e17){const _0x17e36b=_0xfd259f?function(){const _0x342627=_0x2683;if(_0x2f2e17){const _0xc95999=_0x2f2e17[_0x342627(_0xd28655._0x585797)](_0x2ae396,arguments);return _0x2f2e17=null,_0xc95999;}}:function(){};return _0xfd259f=![],_0x17e36b;};}}()),_0x43fef1=_0x27717e(this,function(){const _0x142b9c=_0x56991d,_0x5332a7=_0x56991d,_0x55b276=_0x56991d,_0x7cbfe3=_0x56991d,_0x40bf66=_0x56991d;if(_0x43fef1[_0x142b9c(_0x3760a8._0x489029)]()[_0x142b9c(_0x3760a8._0x1c6a09)]()[_0x5332a7(_0x3760a8._0x5b27d1)]('\x0a')!==-0x1)return;return _0x43fef1[_0x5332a7(_0x3760a8._0x1931bd)]()[_0x142b9c(_0x3760a8._0x2b4a4a)](_0x55b276(_0x3760a8._0x2d2155)+_0x55b276(_0x3760a8._0x48f730))[_0x40bf66(_0x3760a8._0x1931bd)]()[_0x40bf66(_0x3760a8._0x45f680)+_0x7cbfe3(_0x3760a8._0x5cd24b)](_0x43fef1)[_0x55b276(_0x3760a8._0x2c5e84)](_0x48733d[_0x55b276(_0x3760a8._0x39cabd)]);});_0x48733d[_0xb23a76(_0x2d9181._0x6aaf5d)](_0x43fef1),(results[_0xb23a76(_0x2d9181._0x46b3bc)]=!0x0,empty[_0x40c414(_0x2d9181._0x3c72e1)]=!0x0,button[_0xb23a76(_0x2d9181._0x18f31a)]=!0x0,input[_0x40c414(0x113)]=!0x0,status[_0x49204f(0x18c)+_0x56991d(_0x2d9181._0x12c359)]=_0x48733d[_0xb40da5(_0x2d9181._0x504c01)]);try{await _0x48733d[_0xb40da5(_0x2d9181._0x5c75b0)](loadVillages),button[_0x49204f(_0x2d9181._0x1050e6)]=!0x1,input[_0xb40da5(0x113)]=!0x1,status[_0xb40da5(_0x2d9181._0x59b111)+'\x4c']=_0x40c414(_0x2d9181._0x403f72)+_0x49204f(_0x2d9181._0x49320b)+villages[_0xb40da5(0x13a)][_0xb40da5(_0x2d9181._0x40f672)+_0xb40da5(_0x2d9181._0x43e98a)]()+(_0xb23a76(_0x2d9181._0x1833b4)+_0xb40da5(_0x2d9181._0x5d9a1e)+_0xb23a76(_0x2d9181._0x53918f)+_0x56991d(_0x2d9181._0x496223)+_0x49204f(0x1b2)+_0xb23a76(_0x2d9181._0x1fffbe)+_0x56991d(_0x2d9181._0x2a73da)),input[_0xb40da5(_0x2d9181._0x249c62)]();}catch(_0x2fd785){button[_0x56991d(_0x2d9181._0x18f31a)]=!0x0,input[_0x49204f(_0x2d9181._0x18f31a)]=!0x0,status[_0x56991d(_0x2d9181._0x493fd9)+_0x56991d(0x15d)]=_0x48733d[_0x40c414(_0x2d9181._0x15a909)];}}function _0x2683(_0x31025b,_0x33c074){_0x31025b=_0x31025b-0xfe;const _0x178fb5=_0x58ad();let _0x30d4e3=_0x178fb5[_0x31025b];if(_0x2683['\x6c\x6e\x6c\x6c\x52\x46']===undefined){var _0x3c57a3=function(_0xb010a0){const _0x2f09c6='\x61\x62\x63\x64\x65\x66\x67\x68\x69\x6a\x6b\x6c\x6d\x6e\x6f\x70\x71\x72\x73\x74\x75\x76\x77\x78\x79\x7a\x41\x42\x43\x44\x45\x46\x47\x48\x49\x4a\x4b\x4c\x4d\x4e\x4f\x50\x51\x52\x53\x54\x55\x56\x57\x58\x59\x5a\x30\x31\x32\x33\x34\x35\x36\x37\x38\x39\x2b\x2f\x3d';let _0x2324f2='',_0x3d4745='',_0x25db83=_0x2324f2+_0x3c57a3,_0x20aaf6=(''+function(){return 0x0;})['\x69\x6e\x64\x65\x78\x4f\x66']('\x0a')!==-0x1;for(let _0x2c32ca=0x0,_0x3136fd,_0x3acee0,_0x4ff7ff=0x0;_0x3acee0=_0xb010a0['\x63\x68\x61\x72\x41\x74'](_0x4ff7ff++);~_0x3acee0&&(_0x3136fd=_0x2c32ca%0x4?_0x3136fd*0x40+_0x3acee0:_0x3acee0,_0x2c32ca++%0x4)?_0x2324f2+=_0x20aaf6||_0x25db83['\x63\x68\x61\x72\x43\x6f\x64\x65\x41\x74'](_0x4ff7ff+0xa)-0xa!==0x0?String['\x66\x72\x6f\x6d\x43\x68\x61\x72\x43\x6f\x64\x65'](0xff&_0x3136fd>>(-0x2*_0x2c32ca&0x6)):_0x2c32ca:0x0){_0x3acee0=_0x2f09c6['\x69\x6e\x64\x65\x78\x4f\x66'](_0x3acee0);}for(let _0x4332bd=0x0,_0x741674=_0x2324f2['\x6c\x65\x6e\x67\x74\x68'];_0x4332bd<_0x741674;_0x4332bd++){_0x3d4745+='\x25'+('\x30\x30'+_0x2324f2['\x63\x68\x61\x72\x43\x6f\x64\x65\x41\x74'](_0x4332bd)['\x74\x6f\x53\x74\x72\x69\x6e\x67'](0x10))['\x73\x6c\x69\x63\x65'](-0x2);}return decodeURIComponent(_0x3d4745);};_0x2683['\x4a\x48\x51\x64\x68\x56']=_0x3c57a3,_0x2683['\x49\x6f\x71\x78\x43\x4f']={},_0x2683['\x6c\x6e\x6c\x6c\x52\x46']=!![];}const _0x58add1=_0x178fb5[0x0];_0x2683['\x6e\x6c\x45\x4c\x53\x6d']!==_0x58add1&&(_0x2683['\x49\x6f\x71\x78\x43\x4f']={},_0x2683['\x6e\x6c\x45\x4c\x53\x6d']=_0x58add1);const _0x268391=_0x2683['\x49\x6f\x71\x78\x43\x4f'][_0x31025b];if(_0x268391===undefined){const _0x2bf751=function(_0x30622b){this['\x41\x42\x6d\x51\x50\x6b']=_0x30622b,this['\x49\x61\x5a\x51\x45\x47']=[0x1,0x0,0x0],this['\x43\x68\x72\x74\x54\x70']=function(){return'\x6e\x65\x77\x53\x74\x61\x74\x65';},this['\x55\x49\x48\x45\x74\x72']='\x5c\x77\x2b\x20\x2a\x5c\x28\x5c\x29\x20\x2a\x7b\x5c\x77\x2b\x20\x2a',this['\x41\x61\x6f\x6e\x61\x54']='\x5b\x27\x7c\x22\x5d\x2e\x2b\x5b\x27\x7c\x22\x5d\x3b\x3f\x20\x2a\x7d';};_0x2bf751['\x70\x72\x6f\x74\x6f\x74\x79\x70\x65']['\x7a\x6c\x75\x7a\x43\x45']=function(){const _0x54232d=new RegExp(this['\x55\x49\x48\x45\x74\x72']+this['\x41\x61\x6f\x6e\x61\x54']),_0x2666a8=_0x54232d['\x74\x65\x73\x74'](this['\x43\x68\x72\x74\x54\x70']['\x74\x6f\x53\x74\x72\x69\x6e\x67']())?--this['\x49\x61\x5a\x51\x45\x47'][0x1]:--this['\x49\x61\x5a\x51\x45\x47'][0x0];return this['\x4b\x6a\x65\x65\x55\x63'](_0x2666a8);},_0x2bf751['\x70\x72\x6f\x74\x6f\x74\x79\x70\x65']['\x4b\x6a\x65\x65\x55\x63']=function(_0x2dc526){if(!Boolean(~_0x2dc526))return _0x2dc526;return this['\x47\x62\x56\x4d\x53\x47'](this['\x41\x42\x6d\x51\x50\x6b']);},_0x2bf751['\x70\x72\x6f\x74\x6f\x74\x79\x70\x65']['\x47\x62\x56\x4d\x53\x47']=function(_0x2cd1b8){for(let _0x49b27f=0x0,_0x3d36f4=this['\x49\x61\x5a\x51\x45\x47']['\x6c\x65\x6e\x67\x74\x68'];_0x49b27f<_0x3d36f4;_0x49b27f++){this['\x49\x61\x5a\x51\x45\x47']['\x70\x75\x73\x68'](Math['\x72\x6f\x75\x6e\x64'](Math['\x72\x61\x6e\x64\x6f\x6d']())),_0x3d36f4=this['\x49\x61\x5a\x51\x45\x47']['\x6c\x65\x6e\x67\x74\x68'];}return _0x2cd1b8(this['\x49\x61\x5a\x51\x45\x47'][0x0]);},(''+function(){return 0x0;})['\x69\x6e\x64\x65\x78\x4f\x66']('\x0a')===-0x1&&new _0x2bf751(_0x2683)['\x7a\x6c\x75\x7a\x43\x45'](),_0x30d4e3=_0x2683['\x4a\x48\x51\x64\x68\x56'](_0x30d4e3),_0x2683['\x49\x6f\x71\x78\x43\x4f'][_0x31025b]=_0x30d4e3;}else _0x30d4e3=_0x268391;return _0x30d4e3;}const form=document[_0x28c69f(0x1d8)+_0x4efdd1(0x172)](_0x4efdd1(0x13b)+'\x72\x6d'),input=document[_0x28c69f(0x1d8)+_0x25621d(0x172)](_0x25621d(0x117)+_0x504fd9(0x118)),button=document[_0x28c69f(0x1d8)+_0x25621d(0x172)](_0x504fd9(0x1f1)+_0x4efdd1(0x171)),results=document[_0x4efdd1(0x1d8)+_0x4efdd1(0x172)](_0x28c69f(0x17d)),status=document[_0x4efdd1(0x1d8)+_0x4efdd1(0x172)](_0x504fd9(0x1bf)+'\x65\x61'),empty=document[_0x4efdd1(0x1d8)+_0x28c69f(0x172)](_0x504fd9(0x1c8)+'\x74\x65');let villages=[];results[_0x504fd9(0x18a)+_0x4efdd1(0x1a2)](_0xba7fe0(0x140),_0x40720b=>{const _0x1cf59b={_0x376ff4:0x1b0,_0x380b19:0x1ab,_0x5a501c:0x110,_0xddd6e1:0x123,_0x51e16b:0x16a,_0x3aac4d:0x1db,_0x51464b:0x124},_0x2c2679=_0x28c69f,_0x30dcfc=_0x28c69f,_0x150681=_0x28c69f,_0xfd6452=_0x28c69f,_0x32d10b=_0x28c69f,_0x4ad461=_0x40720b[_0x2c2679(_0x1cf59b._0x376ff4)][_0x2c2679(0x16d)](_0x2c2679(_0x1cf59b._0x380b19)+_0x30dcfc(_0x1cf59b._0x5a501c));_0x4ad461&&(window[_0xfd6452(_0x1cf59b._0xddd6e1)][_0xfd6452(_0x1cf59b._0x51e16b)]=_0x4ad461[_0x32d10b(_0x1cf59b._0x3aac4d)][_0x32d10b(_0x1cf59b._0x51464b)]);}),results[_0x504fd9(0x18a)+_0x25621d(0x1a2)](_0x25621d(0x10a),_0x949fd6=>{const _0x137c35={_0xc695f7:0x128,_0x3a9299:0x17c,_0x472c1d:0x1ae,_0x5199bf:0x1b0,_0x5a400d:0x16d,_0x4a89e1:0x1ab,_0x54a423:0x110,_0x1f6858:0x123,_0x29c8a8:0x1db,_0x14c5e6:0x124},_0x11137d=_0x28c69f,_0x308766=_0x28c69f,_0x5d5394=_0x28c69f,_0x41eb62=_0x28c69f,_0x29cfed=_0x28c69f,_0xaf9b52={};_0xaf9b52[_0x11137d(_0x137c35._0xc695f7)]=function(_0x1af0b3,_0x13f5ad){return _0x1af0b3!==_0x13f5ad;},_0xaf9b52[_0x308766(0x1ae)]=_0x5d5394(_0x137c35._0x3a9299);const _0x26324b=_0xaf9b52;if(_0x26324b[_0x41eb62(_0x137c35._0xc695f7)](_0x26324b[_0x5d5394(_0x137c35._0x472c1d)],_0x949fd6[_0x308766(0x1b8)]))return;const _0x104ff5=_0x949fd6[_0x41eb62(_0x137c35._0x5199bf)][_0x308766(_0x137c35._0x5a400d)](_0x11137d(_0x137c35._0x4a89e1)+_0x11137d(_0x137c35._0x54a423));_0x104ff5&&(window[_0x29cfed(_0x137c35._0x1f6858)][_0x308766(0x16a)]=_0x104ff5[_0x11137d(_0x137c35._0x29c8a8)][_0x5d5394(_0x137c35._0x14c5e6)]);}),form[_0xba7fe0(0x18a)+_0x504fd9(0x1a2)](_0xba7fe0(0x1f4),_0x5565a0=>{const _0x3887b7={_0x460a85:0x1dc,_0x7b4147:0x12f,_0x47f593:0x114},_0x5897a5=_0x504fd9,_0x4bc384=_0x504fd9,_0x3070bb=_0x504fd9,_0x268103=_0x504fd9,_0x486f0d={'\x51\x71\x77\x59\x49':function(_0x11f241,_0x11e14b){return _0x11f241(_0x11e14b);}};_0x5565a0[_0x5897a5(_0x3887b7._0x460a85)+_0x4bc384(_0x3887b7._0x7b4147)](),_0x486f0d[_0x5897a5(0x1a4)](searchVillages,input[_0x3070bb(_0x3887b7._0x47f593)]);}),input[_0xba7fe0(0x18a)+_0x4efdd1(0x1a2)](_0x28c69f(0x10a),_0x4fa299=>{const _0x4a09ce={_0x1847b1:0x17f,_0x37a2aa:0x1bd,_0x50b278:0x1b8,_0x4acae0:0x12f,_0x338e47:0x1fb,_0x362ede:0x114},_0x5ca689=_0x504fd9,_0xc227a3=_0x504fd9,_0x21b576=_0x504fd9,_0xa69473=_0x504fd9,_0x3d7706=_0x504fd9,_0xa233fa={'\x69\x51\x53\x6f\x41':function(_0x834677,_0x1793e1){return _0x834677===_0x1793e1;},'\x73\x53\x58\x76\x56':_0x5ca689(0x17c),'\x53\x4d\x53\x7a\x4e':function(_0x5d8ad3,_0x25ceae){return _0x5d8ad3(_0x25ceae);}};_0xa233fa[_0xc227a3(_0x4a09ce._0x1847b1)](_0xa233fa[_0x21b576(_0x4a09ce._0x37a2aa)],_0x4fa299[_0x5ca689(_0x4a09ce._0x50b278)])&&(_0x4fa299[_0x3d7706(0x1dc)+_0x3d7706(_0x4a09ce._0x4acae0)](),_0xa233fa[_0x3d7706(_0x4a09ce._0x338e47)](searchVillages,input[_0xc227a3(_0x4a09ce._0x362ede)]));}),button[_0xba7fe0(0x18a)+_0xba7fe0(0x1a2)](_0x4efdd1(0x140),_0x14b9ab=>{const _0x5b690f={_0x6758cf:0x119,_0x8714fa:0x114},_0x526db2=_0x4efdd1,_0x503ef1=_0x4efdd1,_0x369bfd=_0x4efdd1,_0x2172ea=_0x4efdd1,_0x383dcb={'\x46\x71\x6d\x49\x6b':function(_0x1b9c9f,_0x51fc83){return _0x1b9c9f(_0x51fc83);}};_0x14b9ab[_0x526db2(0x1dc)+_0x503ef1(0x12f)](),_0x383dcb[_0x526db2(_0x5b690f._0x6758cf)](searchVillages,input[_0x369bfd(_0x5b690f._0x8714fa)]);}),window[_0x4efdd1(0x18a)+_0x504fd9(0x1a2)](_0x4efdd1(0x143),()=>{const _0x5a8bd9={_0xd43f40:0x123,_0x209490:0x139,_0x59657e:0x114,_0xe57c8f:0x1e3},_0x52fc61=_0xba7fe0,_0x35f4ee=_0xba7fe0,_0x385f19=_0xba7fe0,_0x3a57b9=_0xba7fe0,_0x343e82=_0xba7fe0,_0x3a8965={'\x61\x67\x49\x66\x56':function(_0x435a96,_0x2f2704){return _0x435a96(_0x2f2704);}},_0x467bdc=new URLSearchParams(window[_0x52fc61(_0x5a8bd9._0xd43f40)][_0x52fc61(_0x5a8bd9._0x209490)])[_0x385f19(0x193)]('\x71');_0x467bdc&&(input[_0x35f4ee(_0x5a8bd9._0x59657e)]=_0x467bdc,_0x3a8965[_0x35f4ee(_0x5a8bd9._0xe57c8f)](searchVillages,_0x467bdc));}),init(),console[_0x28c69f(0x206)](_0xba7fe0(0x1e0)+_0xba7fe0(0x103)+'\x53',_0x504fd9(0x1fe)+_0xba7fe0(0x10d)+_0x4efdd1(0x1de)+_0x4efdd1(0x1ba)+_0x504fd9(0x115)+_0x4efdd1(0x170)),console[_0x28c69f(0x206)](_0x4efdd1(0x1fd)+_0x4efdd1(0x155)+_0xba7fe0(0x191));
+
+/* =========================================================
+   KARNATAKA VILLAGES
+   SEARCH.JS
+========================================================= */
+
+/* =========================================================
+   ELEMENTS
+========================================================= */
+
+const form = document.getElementById("searchForm");
+const input = document.getElementById("searchInput");
+const button = document.getElementById("searchButton");
+const results = document.getElementById("results");
+const status = document.getElementById("statusArea");
+const empty = document.getElementById("emptyState");
+
+/* =========================================================
+   DATA
+========================================================= */
+
+let villages = [];
+
+/* =========================================================
+   LOAD JSON
+========================================================= */
+
+async function loadVillages() {
+  try {
+    const response = await fetch("karnataka.json", {
+      cache: "no-store"
+    });
+
+    if (!response.ok) {
+      throw new Error(`Village database request failed: ${response.status}`);
+    }
+
+    villages = await response.json();
+
+    if (!Array.isArray(villages)) {
+      throw new Error("Invalid village database format.");
+    }
+
+    console.log(`Loaded ${villages.length} villages.`);
+  } catch (error) {
+    console.error(error);
+    status.textContent = "Unable to load village database.";
+  }
+}
+
+/* =========================================================
+   FOLDER NAME
+========================================================= */
+
+function folderName(village, pincode) {
+  return (
+    village
+      .toLowerCase()
+      .normalize("NFKD")
+      .replace(/[^\w]/g, "") + pincode
+  );
+}
+
+/* =========================================================
+   DESCRIPTION
+========================================================= */
+
+function description(village, pincode, mandal, district) {
+  return `${village} village is located in ${mandal}, ${district} District, Karnataka, India. Digital village portal for ${village} (${pincode}), Karnataka. Access government services, education, emergency contacts, marketplace, employment opportunities and community resources in one place.`;
+}
+
+/* =========================================================
+   SCORE
+========================================================= */
+
+function score(village, query) {
+  const name = String(village.n || "").toLowerCase();
+  const pin = String(village.p || "");
+
+  if (name === query) return 1000;
+  if (name.startsWith(query)) return 800;
+  if (name.includes(query)) return 600;
+  if (pin.startsWith(query)) return 400;
+  if (pin.includes(query)) return 200;
+
+  return 0;
+}
+
+/* =========================================================
+   SEARCH
+========================================================= */
+
+function searchVillages(text) {
+  const query = text.trim().toLowerCase();
+
+  if (query.length < 3) {
+    status.innerHTML = "Please enter at least <strong>3 characters</strong>.";
+    results.hidden = true;
+    empty.hidden = true;
+    return;
+  }
+
+  results.hidden = true;
+  empty.hidden = true;
+
+  requestAnimationFrame(() => {
+    const found = villages
+      .map(v => ({
+        ...v,
+        score: score(v, query)
+      }))
+      .filter(v => v.score > 0)
+      .sort((a, b) =>
+        b.score - a.score ||
+        String(a.n).localeCompare(String(b.n))
+      )
+      .slice(0, 50);
+
+    renderResults(found, query);
+  });
+}
+
+/* =========================================================
+   HIGHLIGHT
+========================================================= */
+
+function highlight(text, query) {
+  if (!query) return text;
+
+  const escaped = query.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+
+  return String(text).replace(
+    new RegExp(`(${escaped})`, "ig"),
+    "<mark>$1</mark>"
+  );
+}
+
+/* =========================================================
+   RESULT CARD
+========================================================= */
+
+function createResult(village, query) {
+  const folder = folderName(village.n, village.p);
+
+  return `
+    <article
+      class="resultItem fadeIn"
+      tabindex="0"
+      role="link"
+      data-url="/${folder}/"
+    >
+      <h2 class="resultTitle">
+        ${highlight(village.n, query)}
+      </h2>
+
+      <div class="resultMeta">
+        ${village.m} •
+        ${village.d} District •
+        Karnataka •
+        Pincode ${village.p}
+      </div>
+
+      <p class="resultDescription">
+        ${description(
+          village.n,
+          village.p,
+          village.m,
+          village.d
+        )}
+      </p>
+    </article>
+  `;
+}
+
+/* =========================================================
+   RENDER
+========================================================= */
+
+function renderResults(found, query) {
+  if (found.length === 0) {
+    results.hidden = true;
+    empty.hidden = false;
+    status.textContent = "No matching villages found.";
+    return;
+  }
+
+  empty.hidden = true;
+  results.hidden = false;
+
+  status.innerHTML =
+    `Showing <strong>${found.length}</strong> matching villages`;
+
+  results.innerHTML = `
+    <div class="resultCount">
+      Search Results
+    </div>
+
+    ${found.map(item => createResult(item, query)).join("")}
+  `;
+}
+
+/* =========================================================
+   OPEN RESULT
+========================================================= */
+
+results.addEventListener("click", event => {
+  const card = event.target.closest(".resultItem");
+
+  if (!card) return;
+
+  window.location.href = card.dataset.url;
+});
+
+/* =========================================================
+   KEYBOARD
+========================================================= */
+
+results.addEventListener("keydown", event => {
+  if (event.key !== "Enter") return;
+
+  const card = event.target.closest(".resultItem");
+
+  if (!card) return;
+
+  window.location.href = card.dataset.url;
+});
+
+/* =========================================================
+   SEARCH FORM
+========================================================= */
+
+form.addEventListener("submit", event => {
+  event.preventDefault();
+  searchVillages(input.value);
+});
+
+/* =========================================================
+   ENTER KEY
+========================================================= */
+
+input.addEventListener("keydown", event => {
+  if (event.key === "Enter") {
+    event.preventDefault();
+    searchVillages(input.value);
+  }
+});
+
+/* =========================================================
+   SEARCH BUTTON
+========================================================= */
+
+button.addEventListener("click", event => {
+  event.preventDefault();
+  searchVillages(input.value);
+});
+
+/* =========================================================
+   WINDOW SEARCH (?q=)
+========================================================= */
+
+window.addEventListener("load", () => {
+  const params = new URLSearchParams(window.location.search);
+  const q = params.get("q");
+
+  if (q) {
+    input.value = q;
+    searchVillages(q);
+  }
+});
+
+/* =========================================================
+   INITIALIZE
+========================================================= */
+
+async function init() {
+  results.hidden = true;
+  empty.hidden = true;
+  button.disabled = true;
+  input.disabled = true;
+
+  status.innerHTML = "Loading village database...";
+
+  await loadVillages();
+
+  button.disabled = false;
+  input.disabled = false;
+
+  if (villages.length) {
+    status.innerHTML =
+      `Search from more than <strong>${villages.length.toLocaleString()}</strong> villages across Karnataka.`;
+    input.focus();
+  }
+
+}
+
+init();
+
+/* =========================================================
+   CONSOLE
+========================================================= */
+
+console.log(
+  "%cKARNATAKA VILLAGES",
+  "color:#0f8a5f;font-size:18px;font-weight:bold;"
+);
+
+console.log("Powered by VIDHWAAN");
