@@ -1,1 +1,222 @@
-importScripts("https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.sw.js");const CACHE_NAME="badavanahallikaval577522-v1";self.addEventListener("install",()=>{self.skipWaiting()}),self.addEventListener("activate",a=>{a.waitUntil(Promise.all([caches.keys().then(a=>Promise.all(a.map(a=>{if(a!==CACHE_NAME)return caches.delete(a)}))),self.clients.claim()]))}),self.addEventListener("fetch",a=>{"GET"===a.request.method&&a.respondWith(fetch(a.request).then(e=>{const t=e.clone();return caches.open(CACHE_NAME).then(e=>{e.put(a.request,t)}),e}).catch(()=>caches.match(a.request)))}),self.addEventListener("message",a=>{a.data&&"SKIP_WAITING"===a.data.type&&self.skipWaiting()}),self.addEventListener("push",a=>{if(!a.data)return;const e=a.data.json();self.registration.showNotification(e.title||"BadavanahalliKaval",{body:e.body||"",icon:"/icons/icon-192.png",badge:"/icons/icon-192.png",data:e.url||"/badavanahallikaval577522/"})}),self.addEventListener("notificationclick",a=>{a.notification.close(),a.waitUntil(clients.openWindow(a.notification.data||"/badavanahallikaval577522/"))}),console.log("BadavanahalliKaval Service Worker Loaded");
+/* =========================================
+   VIDHWAAN VILLAGE UNIVERSE
+   SERVICE WORKER TEMPLATE
+========================================= */
+
+/*
+CI/CD VARIABLES
+
+BadavanahalliKaval
+badavanahallikaval577522
+
+Example
+
+BadavanahalliKaval   = Utukur
+badavanahallikaval577522 = utukur524407
+*/
+
+importScripts(
+  "https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.sw.js"
+);
+
+const CACHE_NAME =
+  "badavanahallikaval577522-v1";
+
+/* =========================================
+   INSTALL
+========================================= */
+
+self.addEventListener(
+  "install",
+  () => {
+
+    self.skipWaiting();
+
+  }
+);
+
+/* =========================================
+   ACTIVATE
+========================================= */
+
+self.addEventListener(
+  "activate",
+  event => {
+
+    event.waitUntil(
+
+      Promise.all([
+
+        caches.keys()
+          .then(keys =>
+            Promise.all(
+
+              keys.map(key => {
+
+                if (
+                  key !== CACHE_NAME
+                ) {
+
+                  return caches.delete(
+                    key
+                  );
+
+                }
+
+              })
+
+            )
+          ),
+
+        self.clients.claim()
+
+      ])
+
+    );
+
+  }
+);
+
+/* =========================================
+   NETWORK FIRST
+========================================= */
+
+self.addEventListener(
+  "fetch",
+  event => {
+
+    if (
+      event.request.method !==
+      "GET"
+    ) {
+      return;
+    }
+
+    event.respondWith(
+
+      fetch(
+        event.request
+      )
+
+      .then(response => {
+
+        const responseClone =
+          response.clone();
+
+        caches
+          .open(CACHE_NAME)
+          .then(cache => {
+
+            cache.put(
+              event.request,
+              responseClone
+            );
+
+          });
+
+        return response;
+
+      })
+
+      .catch(() => {
+
+        return caches.match(
+          event.request
+        );
+
+      })
+
+    );
+
+  }
+);
+
+/* =========================================
+   SKIP WAITING
+========================================= */
+
+self.addEventListener(
+  "message",
+  event => {
+
+    if (
+
+      event.data &&
+      event.data.type ===
+      "SKIP_WAITING"
+
+    ) {
+
+      self.skipWaiting();
+
+    }
+
+  }
+);
+
+/* =========================================
+   PUSH
+========================================= */
+
+self.addEventListener(
+  "push",
+  event => {
+
+    if (!event.data) {
+      return;
+    }
+
+    const data =
+      event.data.json();
+
+    self.registration.showNotification(
+
+      data.title || "BadavanahalliKaval",
+
+      {
+        body:
+          data.body || "",
+
+        icon:
+          "/icons/icon-192.png",
+
+        badge:
+          "/icons/icon-192.png",
+
+        data:
+          data.url || "/badavanahallikaval577522/"
+      }
+
+    );
+
+  }
+);
+
+/* =========================================
+   NOTIFICATION CLICK
+========================================= */
+
+self.addEventListener(
+  "notificationclick",
+  event => {
+
+    event.notification.close();
+
+    event.waitUntil(
+
+      clients.openWindow(
+
+        event.notification.data ||
+
+        "/badavanahallikaval577522/"
+
+      )
+
+    );
+
+  }
+);
+
+console.log(
+  "BadavanahalliKaval Service Worker Loaded"
+);
