@@ -1,0 +1,503 @@
+[
+  {
+    "id": "vidhwaan-notifications",
+    "name": "VIDHWAAN ಪ್ರಕಟಣೆಗಳು",
+    "category": "ವಿಧ್ವಾನ್ ಮಾಹಿತಿ",
+    "badge": "ಅಧಿಕೃತ ಪ್ರಕಟಣೆಗಳು",
+    "description": "ವಿಧ್ವಾನ್ ಸಂಸ್ಥೆಯ ಪ್ರಮುಖ ಪ್ರಕಟಣೆಗಳು, ಆ್ಯಪ್‌ಗಳು, ಸೇವೆಗಳು, ವ್ಯಾಪಾರ ಅವಕಾಶಗಳು, ಯೋಜನೆಗಳು ಮತ್ತು ಅಧಿಕೃತ ಮಾಹಿತಿಯನ್ನು ಒಂದೇ ಸ್ಥಳದಲ್ಲಿ ತಿಳಿದುಕೊಳ್ಳಿ.",
+    "url": "https://vidhwaan.com/notifications",
+    "icon": "https://vidhwaan.com/icons1/logo.png",
+    "featured": true
+  },
+  {
+    "id": "vidhwaan-business",
+    "name": "Vidhwaan Business",
+    "category": "ವ್ಯಾಪಾರ ಸೇವೆಗಳು",
+    "badge": "ವ್ಯಾಪಾರ ವೇದಿಕೆ",
+    "description": "ನಿಮ್ಮ ವ್ಯಾಪಾರವನ್ನು ಡಿಜಿಟಲ್ ರೂಪದಲ್ಲಿ ಪ್ರಾರಂಭಿಸಿ ಮತ್ತು ಬೆಳೆಸಿಕೊಳ್ಳಿ. ನಿಮ್ಮ ಅಗತ್ಯಕ್ಕೆ ತಕ್ಕಂತೆ ವೆಬ್‌ಸೈಟ್‌ಗಳು, ಇ-ಕಾಮರ್ಸ್ ವೇದಿಕೆಗಳು, ಮೊಬೈಲ್ ಆ್ಯಪ್‌ಗಳು ಮತ್ತು ಇತರ ಡಿಜಿಟಲ್ ಪರಿಹಾರಗಳನ್ನು ನಿರ್ಮಿಸಿಕೊಳ್ಳಿ.",
+    "url": "https://business.vidhwaan.com",
+    "icon": "https://business.vidhwaan.com/logo.png",
+    "featured": false
+  },
+  {
+    "id": "vidhai",
+    "name": "VidhAI",
+    "category": "ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆ ಸೇವೆಗಳು",
+    "badge": "ನಮ್ಮ AI ತಂಡ",
+    "description": "ನಿಮ್ಮ ಆಲೋಚನೆಗಳನ್ನು ಕಾರ್ಯರೂಪದ ಯೋಜನೆಗಳಾಗಿ ಪರಿವರ್ತಿಸಲು ನಮ್ಮ AI ತಂಡದ ಸಹಾಯ ಪಡೆಯಿರಿ. ನಿಮ್ಮ ಯೋಜನೆಯ ಅಗತ್ಯಗಳು ಮತ್ತು ಬಜೆಟ್ ವಿವರಗಳನ್ನು ಕಳುಹಿಸಿ; AI ಪರಿಹಾರಗಳು, ವ್ಯಾಪಾರ ಸ್ವಯಂಚಾಲನೆ, ವೆಬ್‌ಸೈಟ್‌ಗಳು, ಮೊಬೈಲ್ ಆ್ಯಪ್‌ಗಳು ಮತ್ತು ಸಾಫ್ಟ್‌ವೇರ್ ಅಭಿವೃದ್ಧಿ ಸೇವೆಗಳನ್ನು ಪಡೆಯಿರಿ.",
+    "url": "https://vidhai.vidhwaan.com",
+    "icon": "https://vidhai.vidhwaan.com/icons/icon-512.png",
+    "featured": false
+  },
+  {
+    "id": "kidlab",
+    "name": "KidLab",
+    "category": "ವಿಜ್ಞಾನ",
+    "badge": "ವಿಜ್ಞಾನ ಕಲಿಕಾ ಆ್ಯಪ್",
+    "description": "ವಿದ್ಯಾರ್ಥಿಗಳಿಗಾಗಿ ಸಂವಾದಾತ್ಮಕ ವಿಜ್ಞಾನ ಚಟುವಟಿಕೆಗಳು, ರಸಪ್ರಶ್ನೆಗಳು, ದೃಶ್ಯ ವಿವರಣೆಗಳು ಮತ್ತು ಆಟದ ಮೂಲಕ ಕಲಿಯುವ ಶೈಕ್ಷಣಿಕ ಅನುಭವಗಳನ್ನು ಪಡೆಯಿರಿ.",
+    "url": "https://villagekidlab.vidhwaan.com",
+    "icon": "https://villagekidlab.vidhwaan.com/icons/logo2.png",
+    "featured": false
+  },
+  {
+    "id": "neet",
+    "name": "VIDHWAAN NEET",
+    "category": "ಶಿಕ್ಷಣ",
+    "badge": "365 ದಿನಗಳ NEET ತಯಾರಿ",
+    "description": "ಪಠ್ಯಕ್ರಮದ ಆಧಾರದ ಮೇಲೆ ರೂಪಿಸಲಾದ 365 ದಿನಗಳ NEET ತಯಾರಿ ಆ್ಯಪ್. ದೈನಂದಿನ ಪಾಠಗಳು, ಪ್ರಮುಖ ಪರಿಕಲ್ಪನೆಗಳು, ವಿವರಣೆಗಳು ಮತ್ತು ಅಭ್ಯಾಸ ಪ್ರಶ್ನೆಗಳ ಮೂಲಕ ನಿಮ್ಮ NEET ಪರೀಕ್ಷಾ ತಯಾರಿಯನ್ನು ಉತ್ತಮಪಡಿಸಿಕೊಳ್ಳಿ.",
+    "url": "https://neet.vidhwaan.com",
+    "icon": "https://neet.vidhwaan.com/icons/logo.png",
+    "featured": false
+  },
+  {
+    "id": "aividhya",
+    "name": "AIVidhya",
+    "category": "ಶಿಕ್ಷಣ",
+    "badge": "365 ದಿನಗಳ AI ಕಲಿಕೆ",
+    "description": "365 ದಿನಗಳ ಯೋಜಿತ ಕಲಿಕಾ ಪಯಣದ ಮೂಲಕ ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆಯನ್ನು ಕಲಿಯಿರಿ. ದೈನಂದಿನ ಪಾಠಗಳು, ಸರಳ ವಿವರಣೆಗಳು, ಪ್ರಾಯೋಗಿಕ ಉದಾಹರಣೆಗಳು ಮತ್ತು ಬಹು ಆಯ್ಕೆ ಪ್ರಶ್ನೆಗಳೊಂದಿಗೆ ಮೂಲಭೂತ ಹಂತದಿಂದ ಉನ್ನತ ಹಂತದವರೆಗೆ ಕಲಿಯಿರಿ.",
+    "url": "https://vidhyai.vidhwaan.com",
+    "icon": "https://vidhyai.vidhwaan.com/icons/logo.png",
+    "featured": false
+  },
+  {
+    "id": "vidhwaan-puzzle",
+    "name": "Vidhwaan Puzzle",
+    "category": "ಮನರಂಜನೆ",
+    "badge": "ಸುಡೋಕು ಒಗಟುಗಳು",
+    "description": "ಸರಳ, ಮಧ್ಯಮ ಮತ್ತು ಕಠಿಣ ಹಂತಗಳ ಸುಡೋಕು ಒಗಟುಗಳನ್ನು ಬಿಡಿಸಿ. ನಿಮ್ಮ ಏಕಾಗ್ರತೆ, ತಾರ್ಕಿಕ ಚಿಂತನೆ ಮತ್ತು ಸಮಸ್ಯೆ ಪರಿಹರಿಸುವ ಸಾಮರ್ಥ್ಯವನ್ನು ಹೆಚ್ಚಿಸಿಕೊಳ್ಳಿ.",
+    "url": "https://puzzle.vidhwaan.com",
+    "icon": "https://puzzle.vidhwaan.com/icons/logo.png",
+    "featured": false
+  },
+  {
+    "id": "calculator",
+    "name": "VIDHWAAN Calculator",
+    "category": "ಉಪಯುಕ್ತ ಸಾಧನಗಳು",
+    "badge": "ಸ್ಮಾರ್ಟ್ ಕ್ಯಾಲ್ಕುಲೇಟರ್",
+    "description": "ದೈನಂದಿನ ಲೆಕ್ಕಾಚಾರಗಳು, ಶೇಕಡಾವಾರು, ರಿಯಾಯಿತಿ ಮತ್ತು ವೈಜ್ಞಾನಿಕ ಲೆಕ್ಕಾಚಾರಗಳನ್ನು ಸುಲಭವಾಗಿ ಮಾಡಿ.",
+    "url": "https://calculator.vidhwaan.com",
+    "icon": "https://calculator.vidhwaan.com/icons/logo.png",
+    "featured": false
+  },
+  {
+    "id": "gita",
+    "name": "Bhagavad Gita",
+    "category": "ಆಧ್ಯಾತ್ಮಿಕತೆ",
+    "badge": "ಆಧ್ಯಾತ್ಮಿಕ ಅನುಭವ",
+    "description": "ದೈನಂದಿನ ಆಧ್ಯಾತ್ಮಿಕ ಜ್ಞಾನ, ಭಗವದ್ಗೀತೆಯ ಅಧ್ಯಯನ ಮತ್ತು ಶಾಂತಿಯುತ ಜೀವನಕ್ಕೆ ಮಾರ್ಗದರ್ಶನ ಪಡೆಯಿರಿ.",
+    "url": "https://bhagavad.vidhwaan.com",
+    "icon": "https://bhagavad.vidhwaan.com/icons/icon-512.png",
+    "featured": false
+  },
+  {
+    "id": "ai-writer",
+    "name": "VIDHWAAN AI Writer",
+    "category": "AI ಸೇವೆಗಳು",
+    "badge": "AI ವಿಷಯ ರಚನೆ",
+    "description": "AI ಸಹಾಯದಿಂದ ಬ್ಲಾಗ್‌ಗಳು, ಲೇಖನಗಳು, ಸಾಮಾಜಿಕ ಮಾಧ್ಯಮ ಪೋಸ್ಟ್‌ಗಳು, ಇಮೇಲ್‌ಗಳು ಮತ್ತು ವ್ಯಾಪಾರ ವಿಷಯಗಳನ್ನು ರಚಿಸಿ. ವಿದ್ಯಾರ್ಥಿಗಳು, ವಿಷಯ ರಚನೆಕಾರರು, ವೃತ್ತಿಪರರು ಮತ್ತು ವ್ಯಾಪಾರಿಗಳಿಗೆ ಸೂಕ್ತವಾಗಿದೆ.",
+    "url": "https://writer.vidhwaan.com",
+    "icon": "https://writer.vidhwaan.com/assets/icons/icon-512.png",
+    "featured": false
+  },
+  {
+    "id": "billwaan",
+    "name": "Billwaan App",
+    "category": "ವ್ಯಾಪಾರ",
+    "badge": "ಬಿಲ್‌ಗಳು ಮತ್ತು ಇನ್‌ವಾಯ್ಸ್‌ಗಳು",
+    "description": "ಬಿಲ್‌ಗಳು, ಇನ್‌ವಾಯ್ಸ್‌ಗಳು, ಅಂದಾಜುಗಳು, ದರಪಟ್ಟಿಗಳು, ರಸೀದಿಗಳು ಮತ್ತು ಪ್ರೊಫಾರ್ಮಾ ಇನ್‌ವಾಯ್ಸ್‌ಗಳನ್ನು ರಚಿಸಿ. PDF ಆಗಿ ಉಳಿಸಿ, ಮುದ್ರಿಸಿ ಮತ್ತು ಹಂಚಿಕೊಳ್ಳಿ. ವ್ಯಾಪಾರಗಳು, ಅಂಗಡಿಗಳು ಮತ್ತು ಸ್ವತಂತ್ರ ವೃತ್ತಿಪರರಿಗೆ ಸೂಕ್ತವಾಗಿದೆ.",
+    "url": "https://bill.vidhwaan.com",
+    "icon": "https://bill.vidhwaan.com/icons/icon-512.png",
+    "featured": false
+  },
+  {
+    "id": "vidhwaan-tax",
+    "name": "Vidhwaan Tax",
+    "category": "ತೆರಿಗೆ ಸೇವೆಗಳು",
+    "badge": "ತೆರಿಗೆ ಲೆಕ್ಕಾಚಾರ",
+    "description": "ಆದಾಯ ತೆರಿಗೆ, GST, TDS ಮತ್ತು ಬಂಡವಾಳ ಲಾಭಗಳನ್ನು ಲೆಕ್ಕಹಾಕಿ. ತೆರಿಗೆ ವಿವರಗಳು ಮತ್ತು ದಾಖಲೆಗಳನ್ನು ನಿರ್ವಹಿಸಿ, ಗಡುವುಗಳನ್ನು ತಿಳಿದುಕೊಳ್ಳಿ ಮತ್ತು ತೆರಿಗೆ ಸಿದ್ಧತಾ ವರದಿಯನ್ನು ರಚಿಸಿ.",
+    "url": "https://tax.vidhwaan.com",
+    "icon": "https://tax.vidhwaan.com/icons/logo.png",
+    "featured": false
+  },
+  {
+    "id": "quotes",
+    "name": "Quotes",
+    "category": "ಸ್ಫೂರ್ತಿ",
+    "badge": "ದೈನಂದಿನ ಸ್ಫೂರ್ತಿದಾಯಕ ಉಲ್ಲೇಖಗಳು",
+    "description": "ಉತ್ತಮ ಉಕ್ತಿಗಳು, ಆಳವಾದ ಚಿಂತನೆಗಳು ಮತ್ತು ಪ್ರತಿದಿನ ಸ್ಫೂರ್ತಿ ನೀಡುವ ಮಾತುಗಳನ್ನು ಓದಿ.",
+    "url": "https://quotes.vidhwaan.com",
+    "icon": "https://quotes.vidhwaan.com/icons/icon-512.png",
+    "featured": false
+  },
+  {
+    "id": "code-notes",
+    "name": "Code & Notes",
+    "category": "ಉತ್ಪಾದಕತೆ",
+    "badge": "ವಿದ್ಯಾರ್ಥಿಗಳು ಮತ್ತು ಡೆವಲಪರ್‌ಗಳಿಗಾಗಿ",
+    "description": "ಟಿಪ್ಪಣಿಗಳನ್ನು ಬರೆಯಿರಿ, ಆಲೋಚನೆಗಳನ್ನು ಉಳಿಸಿ, ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಅಭ್ಯಾಸ ಮಾಡಿ, ಕೋಡ್ ತುಣುಕುಗಳನ್ನು ಸಂಗ್ರಹಿಸಿ ಮತ್ತು ಅಧ್ಯಯನ ಹಾಗೂ ಕೆಲಸದ ಮಾಹಿತಿಯನ್ನು ಒಂದೇ ಸ್ಥಳದಲ್ಲಿ ವ್ಯವಸ್ಥಿತಗೊಳಿಸಿ.",
+    "url": "https://apps.vidhwaan.com/",
+    "icon": "https://utukur.vidhwaan.com/icons/dev.png",
+    "featured": false
+  },
+  {
+    "id": "vidhwaan-time",
+    "name": "VIDHWAAN Time",
+    "category": "ಸಮಯ",
+    "badge": "ಮುಂದಿನ ತಲೆಮಾರಿನ ಸಮಯ ವ್ಯವಸ್ಥೆ",
+    "description": "ಸುಂದರವಾದ ಅನಲಾಗ್ ಮತ್ತು ಡಿಜಿಟಲ್ ಗಡಿಯಾರದ ಮೂಲಕ VIDHWAAN Time System ಅನುಭವಿಸಿ. ದೈನಂದಿನ ಜೀವನ ಮತ್ತು ಭವಿಷ್ಯದ ಸ್ಮಾರ್ಟ್ ಸಾಧನಗಳಿಗೆ ಸೂಕ್ತವಾದ ಸಮಯ ವ್ಯವಸ್ಥೆಯನ್ನು ತಿಳಿದುಕೊಳ್ಳಿ.",
+    "url": "https://time.vidhwaan.com",
+    "icon": "https://time.vidhwaan.com/icons/icon-512.png",
+    "featured": false
+  },
+  {
+    "id": "ccl",
+    "name": "CCL",
+    "category": "ಕ್ರೀಡೆ",
+    "badge": "Circle Cricket League",
+    "description": "ಅಧಿಕೃತ Circle Cricket League ವೇದಿಕೆ. ನಿಮ್ಮ ಆಟಗಾರರ ಕಾರ್ಡ್ ರಚಿಸಿ, ಆಟಗಾರರಾಗಿ ನೋಂದಾಯಿಸಿಕೊಳ್ಳಿ ಮತ್ತು Circle 6 (C6), Circle 12 (C12) ಪಂದ್ಯ ಮಾದರಿಗಳನ್ನು ತಿಳಿದುಕೊಳ್ಳಿ.",
+    "url": "https://ccl.vidhwaan.com/",
+    "icon": "https://ccl.vidhwaan.com/icons/icon-512.png",
+    "featured": false
+  },
+  {
+    "id": "app-store",
+    "name": "VIDHWAAN App Store",
+    "category": "ವಿಧ್ವಾನ್ ಆ್ಯಪ್‌ಗಳು",
+    "badge": "ಎಲ್ಲಾ Vidhwaan ಆ್ಯಪ್‌ಗಳು",
+    "description": "Vidhwaan ಸಂಸ್ಥೆಯ ಎಲ್ಲಾ ಆ್ಯಪ್‌ಗಳನ್ನು ಒಂದೇ ಸ್ಥಳದಲ್ಲಿ ಹುಡುಕಿ ಮತ್ತು ಬಳಸಿ. ಇದು ಅಧಿಕೃತ ಆ್ಯಪ್ ಸ್ಟೋರ್ ಆಗಿದೆ.",
+    "url": "https://store.vidhwaan.com",
+    "icon": "https://store.vidhwaan.com/icons/logo.png",
+    "featured": false
+  },
+  {
+    "id": "mygov",
+    "name": "MyGov India",
+    "category": "ಸರ್ಕಾರಿ ಸೇವೆಗಳು",
+    "badge": "ಅಧಿಕೃತ ಸರ್ಕಾರಿ ವೇದಿಕೆ",
+    "description": "ಸರ್ಕಾರದ ಯೋಜನೆಗಳು ಮತ್ತು ಉಪಕ್ರಮಗಳಲ್ಲಿ ಭಾಗವಹಿಸಿ, ನಿಮ್ಮ ಅಭಿಪ್ರಾಯಗಳನ್ನು ಹಂಚಿಕೊಳ್ಳಿ ಮತ್ತು ದೇಶದ ಅಭಿವೃದ್ಧಿ ಕಾರ್ಯಕ್ರಮಗಳ ಕುರಿತು ಮಾಹಿತಿ ಪಡೆಯಿರಿ.",
+    "url": "https://www.mygov.in/",
+    "icon": "https://utukur.vidhwaan.com/icons/gov.png"
+  },
+  {
+    "id": "aadhaar",
+    "name": "ಆಧಾರ್ ಸೇವೆಗಳು",
+    "category": "ಗುರುತಿನ ಸೇವೆಗಳು",
+    "badge": "UIDAI",
+    "description": "ಆಧಾರ್ ಕಾರ್ಡ್ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ ಮತ್ತು ಆಧಾರ್ ಸಂಬಂಧಿತ ಲಭ್ಯವಿರುವ ಸೇವೆಗಳನ್ನು ಪಡೆಯಿರಿ.",
+    "url": "https://uidai.gov.in/en/",
+    "icon": "https://utukur.vidhwaan.com/icons/gov.png"
+  },
+  {
+    "id": "digilocker",
+    "name": "ಡಿಜಿಲಾಕರ್",
+    "category": "ಡಿಜಿಟಲ್ ದಾಖಲೆಗಳು",
+    "badge": "ಡಿಜಿಟಲ್ ಇಂಡಿಯಾ",
+    "description": "ಆಧಾರ್, PAN, ಅಂಕಪಟ್ಟಿಗಳು, ಚಾಲನಾ ಪರವಾನಗಿ ಮತ್ತು ಇತರ ದಾಖಲೆಗಳನ್ನು ಡಿಜಿಟಲ್ ರೂಪದಲ್ಲಿ ಸುರಕ್ಷಿತವಾಗಿ ಪಡೆಯಿರಿ.",
+    "url": "https://www.digilocker.gov.in/",
+    "icon": "https://utukur.vidhwaan.com/icons/gov.png"
+  },
+  {
+    "id": "pan",
+    "name": "ತಕ್ಷಣದ PAN ಕಾರ್ಡ್",
+    "category": "ಆದಾಯ ತೆರಿಗೆ",
+    "badge": "PAN ಸೇವೆಗಳು",
+    "description": "ಹೊಸ PAN ಕಾರ್ಡ್‌ಗೆ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ ಮತ್ತು ಅರ್ಹರಾಗಿದ್ದರೆ ತಕ್ಷಣದ ಇ-PAN ಸೇವೆಯನ್ನು ಪಡೆಯಿರಿ.",
+    "url": "https://eportal.incometax.gov.in/iec/foservices/#/pre-login/instant-e-pan/getNewEpan",
+    "icon": "https://utukur.vidhwaan.com/icons/gov.png"
+  },
+  {
+    "id": "voter",
+    "name": "ಮತದಾರರ ಸೇವೆಗಳು",
+    "category": "ಚುನಾವಣಾ ಸೇವೆಗಳು",
+    "badge": "ಭಾರತ ಚುನಾವಣಾ ಆಯೋಗ",
+    "description": "ಮತದಾರರ ಗುರುತಿನ ಚೀಟಿಗೆ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ, ವಿವರಗಳನ್ನು ತಿದ್ದುಪಡಿ ಮಾಡಿ ಮತ್ತು ಮತದಾರರ ಪಟ್ಟಿಯನ್ನು ಪರಿಶೀಲಿಸಿ.",
+    "url": "https://voters.eci.gov.in/",
+    "icon": "https://utukur.vidhwaan.com/icons/gov.png"
+  },
+  {
+    "id": "electricity",
+    "name": "ಕರ್ನಾಟಕ ವಿದ್ಯುತ್ ಸೇವೆಗಳು",
+    "category": "ಸಾರ್ವಜನಿಕ ಉಪಯುಕ್ತತಾ ಸೇವೆಗಳು",
+    "badge": "BESCOM",
+    "description": "ಕರ್ನಾಟಕದ ವಿದ್ಯುತ್ ಸೇವೆಗಳು, ವಿದ್ಯುತ್ ವ್ಯತ್ಯಯದ ದೂರುಗಳು ಮತ್ತು ಗ್ರಾಹಕ ಸೇವೆಗಳ ಮಾಹಿತಿಯನ್ನು ಪಡೆಯಿರಿ.",
+    "url": "https://www.bescom.co.in/",
+    "icon": "https://utukur.vidhwaan.com/icons/gov.png"
+  },
+  {
+    "id": "hpgas",
+    "name": "HP Gas",
+    "category": "ಅನಿಲ ಸೇವೆಗಳು",
+    "badge": "ಅನಿಲ ಸಿಲಿಂಡರ್ ಕಾಯ್ದಿರಿಸುವಿಕೆ",
+    "description": "ಅನಿಲ ಸಿಲಿಂಡರ್ ಕಾಯ್ದಿರಿಸಿ, ವಿತರಣೆಯ ಸ್ಥಿತಿಯನ್ನು ತಿಳಿದುಕೊಳ್ಳಿ ಮತ್ತು ಪಾವತಿಗಳನ್ನು ಮಾಡಿ.",
+    "url": "https://myhpgas.in/myHPGas/QuickPay.aspx",
+    "icon": "https://utukur.vidhwaan.com/icons/gov.png"
+  },
+  {
+    "id": "umang",
+    "name": "UMANG",
+    "category": "ಸರ್ಕಾರಿ ಸೇವೆಗಳು",
+    "badge": "ಒಂದೇ ವೇದಿಕೆಯಲ್ಲಿ ಹಲವು ಸೇವೆಗಳು",
+    "description": "PF, ಪಿಂಚಣಿ, ಅನಿಲ, ಆಧಾರ್ ಮತ್ತು ವಿವಿಧ ಸರ್ಕಾರಿ ಸೇವೆಗಳನ್ನು ಒಂದೇ ವೇದಿಕೆಯಲ್ಲಿ ಪಡೆಯಿರಿ.",
+    "url": "https://web.umang.gov.in/",
+    "icon": "https://utukur.vidhwaan.com/icons/gov.png"
+  },
+  {
+    "id": "parivahan",
+    "name": "ಚಾಲನಾ ಪರವಾನಗಿ ಮತ್ತು ವಾಹನ ಸೇವೆಗಳು",
+    "category": "ಸಾರಿಗೆ ಸೇವೆಗಳು",
+    "badge": "ಪರಿವಹನ್",
+    "description": "ಚಾಲನಾ ಪರವಾನಗಿ, ವಾಹನ ನೋಂದಣಿ, RC ಮತ್ತು ಇತರ ಸಾರಿಗೆ ಸೇವೆಗಳನ್ನು ಪಡೆಯಿರಿ.",
+    "url": "https://parivahan.gov.in/",
+    "icon": "https://utukur.vidhwaan.com/icons/gov.png"
+  },
+  {
+    "id": "passport",
+    "name": "ಪಾಸ್‌ಪೋರ್ಟ್ ಸೇವೆ",
+    "category": "ಪ್ರಯಾಣ ದಾಖಲೆಗಳು",
+    "badge": "ವಿದೇಶಾಂಗ ವ್ಯವಹಾರಗಳ ಸಚಿವಾಲಯ",
+    "description": "ಪಾಸ್‌ಪೋರ್ಟ್‌ಗೆ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ, ಅಪಾಯಿಂಟ್‌ಮೆಂಟ್ ಕಾಯ್ದಿರಿಸಿ ಮತ್ತು ಅರ್ಜಿಯ ಸ್ಥಿತಿಯನ್ನು ಪರಿಶೀಲಿಸಿ.",
+    "url": "https://www.passportindia.gov.in/",
+    "icon": "https://utukur.vidhwaan.com/icons/gov.png"
+  },
+  {
+    "id": "udyam",
+    "name": "MSME ನೋಂದಣಿ",
+    "category": "ವ್ಯಾಪಾರ ಸೇವೆಗಳು",
+    "badge": "ಉದ್ಯಮ್ ನೋಂದಣಿ",
+    "description": "ನಿಮ್ಮ ಉದ್ಯಮವನ್ನು MSME ಆಗಿ ನೋಂದಾಯಿಸಿ ಮತ್ತು ಸಂಬಂಧಿತ ಸರ್ಕಾರಿ ಯೋಜನೆಗಳು ಹಾಗೂ ಸೌಲಭ್ಯಗಳ ಕುರಿತು ಮಾಹಿತಿ ಪಡೆಯಿರಿ.",
+    "url": "https://www.udyamregistration.gov.in/UdyamRegistration.aspx",
+    "icon": "https://utukur.vidhwaan.com/icons/gov.png"
+  },
+  {
+    "id": "karnataka-seva-one",
+    "name": "ಕರ್ನಾಟಕ ನಮ್ಮ ಸೇವೆ (Seva One)",
+    "category": "ಕರ್ನಾಟಕ ಸರ್ಕಾರದ ಸೇವೆಗಳು",
+    "badge": "ಸರ್ಕಾರಿ ಇ-ಸೇವೆಗಳು",
+    "description": "ಕರ್ನಾಟಕ ಸರ್ಕಾರದ ನಾಗರಿಕ ಸೇವೆಗಳು, ಪ್ರಮಾಣಪತ್ರಗಳು, ಅರ್ಜಿಗಳು ಮತ್ತು ವಿವಿಧ ಇಲಾಖೆಗಳ ಸೇವೆಗಳನ್ನು ಪಡೆಯಿರಿ.",
+    "url": "https://sevaone.karnataka.gov.in/",
+    "icon": "https://utukur.vidhwaan.com/icons/gov.png"
+  },
+  {
+    "id": "karnataka-seva-sindhu",
+    "name": "ಸೇವಾ ಸಿಂಧು",
+    "category": "ಕರ್ನಾಟಕ ಸರ್ಕಾರದ ಸೇವೆಗಳು",
+    "badge": "ನಾಗರಿಕ ಸೇವೆಗಳು",
+    "description": "ಕರ್ನಾಟಕ ಸರ್ಕಾರದ ವಿವಿಧ ಇಲಾಖೆಗಳ ನಾಗರಿಕ ಸೇವೆಗಳನ್ನು ಒಂದೇ ವೇದಿಕೆಯಲ್ಲಿ ಪಡೆಯಿರಿ. ಅರ್ಜಿಗಳು ಮತ್ತು ಸರ್ಕಾರಿ ಸೇವೆಗಳ ಮಾಹಿತಿಯನ್ನು ಪರಿಶೀಲಿಸಿ.",
+    "url": "https://sevasindhu.karnataka.gov.in/",
+    "icon": "https://utukur.vidhwaan.com/icons/gov.png"
+  },
+  {
+    "id": "karnataka-police",
+    "name": "ಕರ್ನಾಟಕ ಪೊಲೀಸ್ ಆನ್‌ಲೈನ್ ಸೇವೆಗಳು",
+    "category": "ಪೊಲೀಸ್ ಸೇವೆಗಳು",
+    "badge": "ಕರ್ನಾಟಕ ರಾಜ್ಯ ಪೊಲೀಸ್",
+    "description": "ಕರ್ನಾಟಕ ಪೊಲೀಸ್ ಇಲಾಖೆಯ ಅಧಿಕೃತ ಮಾಹಿತಿ, ನಾಗರಿಕ ಸೇವೆಗಳು ಮತ್ತು ಪೊಲೀಸ್ ಸಂಬಂಧಿತ ಸೇವೆಗಳನ್ನು ಪಡೆಯಿರಿ.",
+    "url": "https://ksp.karnataka.gov.in/",
+    "icon": "https://utukur.vidhwaan.com/icons/gov.png"
+  },
+  {
+    "id": "karnataka-government",
+    "name": "ಕರ್ನಾಟಕ ಸರ್ಕಾರ",
+    "category": "ಸರ್ಕಾರಿ ಮಾಹಿತಿ",
+    "badge": "ಅಧಿಕೃತ ರಾಜ್ಯ ಸರ್ಕಾರಿ ಜಾಲತಾಣ",
+    "description": "ಕರ್ನಾಟಕ ಸರ್ಕಾರದ ಇಲಾಖೆಗಳು, ಸರ್ಕಾರಿ ಪ್ರಕಟಣೆಗಳು, ಯೋಜನೆಗಳು ಮತ್ತು ನಾಗರಿಕರಿಗೆ ಲಭ್ಯವಿರುವ ಮಾಹಿತಿಯನ್ನು ಪಡೆಯಿರಿ.",
+    "url": "https://www.karnataka.gov.in/",
+    "icon": "https://utukur.vidhwaan.com/icons/gov.png"
+  },
+  {
+    "id": "emergency",
+    "title": "ತುರ್ತು ಸಹಾಯ",
+    "number": "112",
+    "icon": "🚨",
+    "description": "ಪೊಲೀಸ್, ಅಗ್ನಿಶಾಮಕ, ವೈದ್ಯಕೀಯ ಸೇರಿದಂತೆ ತುರ್ತು ನೆರವಿಗಾಗಿ ಕರೆ ಮಾಡಿ."
+  },
+  {
+    "id": "police",
+    "title": "ಪೊಲೀಸ್ ನಿಯಂತ್ರಣ ಕೊಠಡಿ",
+    "number": "100",
+    "icon": "👮",
+    "description": "ಪೊಲೀಸ್ ನೆರವು, ಅಪರಾಧ ಘಟನೆಗಳು ಮತ್ತು ತಕ್ಷಣದ ಪೊಲೀಸ್ ರಕ್ಷಣೆಯ ಅಗತ್ಯವಿದ್ದರೆ ಕರೆ ಮಾಡಿ."
+  },
+  {
+    "id": "fire",
+    "title": "ಅಗ್ನಿಶಾಮಕ ಮತ್ತು ರಕ್ಷಣಾ ಸೇವೆ",
+    "number": "101",
+    "icon": "🔥",
+    "description": "ಬೆಂಕಿ ಅವಘಡಗಳು ಮತ್ತು ರಕ್ಷಣಾ ಕಾರ್ಯಾಚರಣೆಗಳಿಗೆ ಕರೆ ಮಾಡಿ."
+  },
+  {
+    "id": "ambulance102",
+    "title": "ಆಂಬುಲೆನ್ಸ್ ಸೇವೆ",
+    "number": "102",
+    "icon": "🚑",
+    "description": "ವೈದ್ಯಕೀಯ ತುರ್ತು ಸಂದರ್ಭಗಳಲ್ಲಿ ಆಂಬುಲೆನ್ಸ್ ನೆರವಿಗಾಗಿ ಕರೆ ಮಾಡಿ."
+  },
+  {
+    "id": "ambulance108",
+    "title": "ಅಪಘಾತ ಮತ್ತು ತುರ್ತು ಆಂಬುಲೆನ್ಸ್",
+    "number": "108",
+    "icon": "🚑",
+    "description": "ಅಪಘಾತಗಳು, ಗಂಭೀರ ಆರೋಗ್ಯ ತುರ್ತು ಪರಿಸ್ಥಿತಿಗಳು ಮತ್ತು ವೈದ್ಯಕೀಯ ಸಾರಿಗೆ ನೆರವಿಗಾಗಿ ಕರೆ ಮಾಡಿ."
+  },
+  {
+    "id": "women",
+    "title": "ಮಹಿಳಾ ಸಹಾಯವಾಣಿ",
+    "number": "181",
+    "icon": "👩",
+    "description": "ಮಹಿಳೆಯರ ಮೇಲಿನ ಹಿಂಸೆ, ಕೌಟುಂಬಿಕ ಸಮಸ್ಯೆಗಳು ಮತ್ತು ತುರ್ತು ನೆರವಿಗಾಗಿ ಸಂಪರ್ಕಿಸಿ."
+  },
+  {
+    "id": "womenpolice",
+    "title": "ಮಹಿಳಾ ಪೊಲೀಸ್ ಸಹಾಯವಾಣಿ",
+    "number": "1091",
+    "icon": "👮‍♀️",
+    "description": "ಮಹಿಳೆಯರ ಮೇಲಿನ ಕಿರುಕುಳ ಮತ್ತು ಸುರಕ್ಷತೆಗೆ ಸಂಬಂಧಿಸಿದ ತುರ್ತು ನೆರವಿಗಾಗಿ ಕರೆ ಮಾಡಿ."
+  },
+  {
+    "id": "child",
+    "title": "ಮಕ್ಕಳ ಸಹಾಯವಾಣಿ",
+    "number": "1098",
+    "icon": "🧒",
+    "description": "ಮಕ್ಕಳ ಮೇಲಿನ ದೌರ್ಜನ್ಯ, ಬಾಲಕಾರ್ಮಿಕ ಸಮಸ್ಯೆಗಳು, ಕಾಣೆಯಾದ ಮಕ್ಕಳು ಮತ್ತು ಮಕ್ಕಳ ರಕ್ಷಣೆಗೆ ಸಂಬಂಧಿಸಿದ ಸಂದರ್ಭಗಳನ್ನು ವರದಿ ಮಾಡಿ."
+  },
+  {
+    "id": "cybercrime",
+    "title": "ಸೈಬರ್ ಅಪರಾಧ ದೂರು",
+    "number": "1930",
+    "icon": "🛡️",
+    "description": "UPI ವಂಚನೆ, ಆನ್‌ಲೈನ್ ಬ್ಯಾಂಕಿಂಗ್ ವಂಚನೆ ಮತ್ತು ಇತರ ಸೈಬರ್ ಅಪರಾಧಗಳ ಕುರಿತು ತಕ್ಷಣ ದೂರು ನೀಡಿ."
+  },
+  {
+    "id": "electricityhelpline",
+    "title": "ವಿದ್ಯುತ್ ದೂರುಗಳು",
+    "number": "1912",
+    "icon": "⚡",
+    "description": "ವಿದ್ಯುತ್ ವ್ಯತ್ಯಯ, ವಿದ್ಯುತ್ ಪೂರೈಕೆಯ ಸಮಸ್ಯೆಗಳು ಮತ್ತು ವಿದ್ಯುತ್ ಸಂಬಂಧಿತ ದೂರುಗಳನ್ನು ದಾಖಲಿಸಿ."
+  },
+  {
+    "id": "kisan",
+    "title": "ರೈತ ಸಹಾಯ ಕೇಂದ್ರ",
+    "number": "1551",
+    "icon": "🌾",
+    "description": "ಕೃಷಿ ಸಲಹೆ, ಬೆಳೆ ಮಾಹಿತಿ ಮತ್ತು ರೈತರ ಕಲ್ಯಾಣ ಯೋಜನೆಗಳ ಕುರಿತು ನೆರವು ಪಡೆಯಿರಿ."
+  },
+  {
+    "id": "voterhelpline",
+    "title": "ಮತದಾರರ ಸಹಾಯವಾಣಿ",
+    "number": "1950",
+    "icon": "🗳️",
+    "description": "ಮತದಾರರ ಗುರುತಿನ ಚೀಟಿ, ಮತದಾರರ ಪಟ್ಟಿ, ನೋಂದಣಿ ಮತ್ತು ಚುನಾವಣಾ ಮಾಹಿತಿಗಾಗಿ ಕರೆ ಮಾಡಿ. ಕೆಲವು ಪ್ರದೇಶಗಳಲ್ಲಿ ಸ್ಥಳೀಯ STD ಕೋಡ್ ಅಗತ್ಯವಾಗಬಹುದು."
+  },
+  {
+    "id": "karnataka-janaspandana",
+    "title": "ಕರ್ನಾಟಕ ಜನಸ್ಪಂದನ ಸಾರ್ವಜನಿಕ ಕುಂದುಕೊರತೆ ಸಹಾಯವಾಣಿ",
+    "number": "1902",
+    "icon": "📞",
+    "description": "ಕರ್ನಾಟಕ ಸರ್ಕಾರದ ಇಲಾಖೆಗಳು ಮತ್ತು ಸಾರ್ವಜನಿಕ ಸೇವೆಗಳಿಗೆ ಸಂಬಂಧಿಸಿದ ಕುಂದುಕೊರತೆಗಳನ್ನು ದಾಖಲಿಸಲು ಜನಸ್ಪಂದನ ಸಹಾಯವಾಣಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ."
+  },
+  {
+    "id": "gas",
+    "title": "LPG ಅನಿಲ ಸೋರಿಕೆ ತುರ್ತು ಸಹಾಯ",
+    "number": "1906",
+    "icon": "⛽",
+    "description": "LPG ಅನಿಲ ಸೋರಿಕೆ ಮತ್ತು ಅನಿಲಕ್ಕೆ ಸಂಬಂಧಿಸಿದ ತುರ್ತು ಸಂದರ್ಭಗಳಲ್ಲಿ ತಕ್ಷಣ ಕರೆ ಮಾಡಿ."
+  },
+  {
+    "id": "disasterstate",
+    "title": "ರಾಜ್ಯ ವಿಪತ್ತು ನಿಯಂತ್ರಣ ಕೊಠಡಿ",
+    "number": "1070",
+    "icon": "🌧️",
+    "description": "ಪ್ರವಾಹ, ಚಂಡಮಾರುತ ಮತ್ತು ಇತರ ನೈಸರ್ಗಿಕ ವಿಪತ್ತುಗಳ ಸಂದರ್ಭದಲ್ಲಿ ರಾಜ್ಯಮಟ್ಟದ ತುರ್ತು ನೆರವಿಗಾಗಿ ಕರೆ ಮಾಡಿ."
+  },
+  {
+    "id": "disasterdistrict",
+    "title": "ಜಿಲ್ಲಾ ವಿಪತ್ತು ನಿಯಂತ್ರಣ ಕೊಠಡಿ",
+    "number": "1077",
+    "icon": "🌊",
+    "description": "ಜಿಲ್ಲಾಮಟ್ಟದ ವಿಪತ್ತು ಮತ್ತು ತುರ್ತು ಪರಿಸ್ಥಿತಿಗಳ ನೆರವಿಗಾಗಿ ಕರೆ ಮಾಡಿ."
+  },
+  {
+    "id": "highway",
+    "title": "ರಾಷ್ಟ್ರೀಯ ಹೆದ್ದಾರಿ ತುರ್ತು ಸಹಾಯ",
+    "number": "1033",
+    "icon": "🛣️",
+    "description": "ರಾಷ್ಟ್ರೀಯ ಹೆದ್ದಾರಿಗಳಲ್ಲಿ ಸಂಭವಿಸುವ ಅಪಘಾತಗಳು ಮತ್ತು ತುರ್ತು ನೆರವಿಗಾಗಿ ಸಂಪರ್ಕಿಸಿ."
+  },
+  {
+    "id": "seniorcitizen",
+    "title": "ಹಿರಿಯ ನಾಗರಿಕರ ಸಹಾಯವಾಣಿ",
+    "number": "14567",
+    "icon": "🧓",
+    "description": "ಹಿರಿಯ ನಾಗರಿಕರಿಗೆ ಮಾಹಿತಿ, ಮಾರ್ಗದರ್ಶನ, ಭಾವನಾತ್ಮಕ ಬೆಂಬಲ ಮತ್ತು ಅಗತ್ಯ ನೆರವಿಗಾಗಿ ರಾಷ್ಟ್ರೀಯ Elderline ಸಹಾಯವಾಣಿಗೆ ಕರೆ ಮಾಡಿ."
+  },
+  {
+    "id": "bloodbank",
+    "title": "ರಕ್ತನಿಧಿ ಮಾಹಿತಿ",
+    "number": "1910",
+    "icon": "🩸",
+    "description": "ರಕ್ತನಿಧಿಗಳಿಗೆ ಸಂಬಂಧಿಸಿದ ಮಾಹಿತಿ ಮತ್ತು ನೆರವಿಗಾಗಿ ಸಂಪರ್ಕಿಸಿ."
+  },
+  {
+    "id": "consumer",
+    "title": "ರಾಷ್ಟ್ರೀಯ ಗ್ರಾಹಕ ಸಹಾಯವಾಣಿ",
+    "number": "1915",
+    "icon": "📞",
+    "description": "ಸರಕುಗಳು ಮತ್ತು ಸೇವೆಗಳಿಗೆ ಸಂಬಂಧಿಸಿದ ಗ್ರಾಹಕ ದೂರುಗಳು ಮತ್ತು ಸಮಸ್ಯೆಗಳನ್ನು ದಾಖಲಿಸಿ."
+  },
+  {
+    "id": 1,
+    "badge": "ಅಧಿಕೃತ",
+    "time": "ಜಾಗತಿಕ ಜಾಲ",
+    "title": "Vidhwaan",
+    "description": "ಗ್ರಾಮ ಆಧಾರಿತ ಜಾಗತಿಕ ತಂತ್ರಜ್ಞಾನ ಕಂಪನಿ. Vidhwaan ವೇದಿಕೆಗಳು, ತಂತ್ರಜ್ಞಾನ ಉತ್ಪನ್ನಗಳು, AI ವ್ಯವಸ್ಥೆಗಳು, ಸಾಂಸ್ಕೃತಿಕ ಉಪಕ್ರಮಗಳು, ಸಮುದಾಯ ಯೋಜನೆಗಳು ಮತ್ತು ಹೊಸ ಆವಿಷ್ಕಾರಗಳನ್ನು ಒಗ್ಗೂಡಿಸುವ ಅಧಿಕೃತ ಡಿಜಿಟಲ್ ಪರಿಸರ.",
+    "url": "https://vidhwaan.com"
+  },
+  {
+    "id": 2,
+    "badge": "ತಂತ್ರಜ್ಞಾನ",
+    "time": "ಜಾಗತಿಕ",
+    "title": "Vidhwaan Technologies",
+    "description": "ಸ್ಟಾರ್ಟ್‌ಅಪ್‌ಗಳು, ಸಂಸ್ಥೆಗಳು ಮತ್ತು ಸಮುದಾಯಗಳಿಗಾಗಿ ಆಧುನಿಕ ಡಿಜಿಟಲ್ ಮೂಲಸೌಕರ್ಯ, ಸ್ವಯಂಚಾಲಿತ ವ್ಯವಸ್ಥೆಗಳು, ಕ್ಲೌಡ್ ವೇದಿಕೆಗಳು ಮತ್ತು ವಿಸ್ತರಿಸಬಹುದಾದ ಸಾಫ್ಟ್‌ವೇರ್ ಪರಿಹಾರಗಳು.",
+    "url": "https://tech.vidhwaan.com"
+  },
+  {
+    "id": 3,
+    "badge": "AI ಪರಿಸರ ವ್ಯವಸ್ಥೆ",
+    "time": "ಪ್ರಮುಖ ವೇದಿಕೆ",
+    "title": "Vidhwaan AI",
+    "description": "AI ಸಹಾಯಕರು, ಸ್ವಯಂಚಾಲಿತ ವ್ಯವಸ್ಥೆಗಳು, ಉತ್ಪಾದಕತಾ ಸಾಧನಗಳು, ಜ್ಞಾನ ವೇದಿಕೆಗಳು ಮತ್ತು ಮುಂದಿನ ತಲೆಮಾರಿನ ಡಿಜಿಟಲ್ ಅನುಭವಗಳಿಗೆ ಬೆಂಬಲ ನೀಡುವ AI ವೇದಿಕೆ.",
+    "url": "https://ai.vidhwaan.com"
+  },
+  {
+    "id": 4,
+    "badge": "ವ್ಯಾಪಾರ ವೇದಿಕೆ",
+    "time": "ವ್ಯಾಪಾರ",
+    "title": "Vidhwaan Business",
+    "description": "ವ್ಯಾಪಾರಗಳು ಸರಳ ಮತ್ತು ಆಧುನಿಕ ತಂತ್ರಜ್ಞಾನದ ಮೂಲಕ ವೃತ್ತಿಪರ ವೆಬ್‌ಸೈಟ್‌ಗಳು ಮತ್ತು ಇ-ಕಾಮರ್ಸ್ ಆ್ಯಪ್‌ಗಳನ್ನು ನಿರ್ಮಿಸಲು ನೆರವಾಗುವ ಡಿಜಿಟಲ್ ವ್ಯಾಪಾರ ವೇದಿಕೆ.",
+    "url": "https://business.vidhwaan.com"
+  },
+  {
+    "id": 5,
+    "badge": "ಫೌಂಡೇಶನ್",
+    "time": "ಸಾಮಾಜಿಕ ಪ್ರಭಾವ",
+    "title": "Vidhwaan Foundation",
+    "description": "ತಂತ್ರಜ್ಞಾನದ ಮೂಲಕ ಪ್ರವೇಶಯೋಗ್ಯತೆ, ಶಿಕ್ಷಣ, ಎಲ್ಲರನ್ನೂ ಒಳಗೊಳ್ಳುವಿಕೆ ಮತ್ತು ಸಮುದಾಯ ಸಬಲೀಕರಣವನ್ನು ಉತ್ತೇಜಿಸುವ ಸಾಮಾಜಿಕ ಉಪಕ್ರಮಗಳು.",
+    "url": "https://foundation.vidhwaan.com"
+  },
+  {
+    "id": 6,
+    "badge": "AI ಸೇವೆಗಳು",
+    "time": "ಸ್ಮಾರ್ಟ್ ಸ್ವಯಂಚಾಲನೆ",
+    "title": "VidhAI",
+    "description": "AI ಸ್ವಯಂಚಾಲನೆ, ವ್ಯಾಪಾರ ಪರಿಹಾರಗಳು, ವೆಬ್‌ಸೈಟ್ ಅಭಿವೃದ್ಧಿ, ಕಾರ್ಯಪ್ರವಾಹ ಸುಧಾರಣೆ ಮತ್ತು ಆಧುನಿಕ ಡಿಜಿಟಲ್ ಪರಿವರ್ತನಾ ಸೇವೆಗಳು.",
+    "url": "https://vidhai.vidhwaan.com"
+  },
+  {
+    "id": 7,
+    "badge": "ಮಾರುಕಟ್ಟೆ ವೇದಿಕೆ",
+    "time": "ಮಾರುಕಟ್ಟೆ",
+    "title": "Online Shop",
+    "description": "ಸ್ಥಳೀಯ ಉತ್ಪನ್ನಗಳು, ಸೇವೆಗಳು ಮತ್ತು ಗ್ರಾಮೀಣ ವ್ಯಾಪಾರಗಳನ್ನು ಸಂಪರ್ಕಿಸುವ ಆಧುನಿಕ ಡಿಜಿಟಲ್ ಮಾರುಕಟ್ಟೆ ವೇದಿಕೆ.",
+    "url": "https://market.vidhwaan.com"
+  }
+]
