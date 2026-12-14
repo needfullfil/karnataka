@@ -29,7 +29,7 @@ jobs:
           const fs = require("fs");
 
           const villages = JSON.parse(
-            fs.readFileSync("karnataka.json", "utf8")
+            fs.readFileSync("0166737256.json", "utf8")
           );
 
           function folderName(village, pincode) {
@@ -49,7 +49,7 @@ jobs:
             xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
           <url>
-            <loc>https://ap.vidhwaan.com/</loc>
+            <loc>https://karnataka.vidhwaan.com/</loc>
             <lastmod>${today}</lastmod>
             <changefreq>daily</changefreq>
             <priority>1.0</priority>
@@ -62,7 +62,7 @@ jobs:
 
             xml += `
           <url>
-            <loc>https://ap.vidhwaan.com/${folder}/</loc>
+            <loc>https://karnataka.vidhwaan.com/${folder}/</loc>
             <lastmod>${today}</lastmod>
             <changefreq>weekly</changefreq>
             <priority>0.9</priority>
