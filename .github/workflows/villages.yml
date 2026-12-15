@@ -1259,9 +1259,14 @@ jobs:
           # Stage all generated files, protected files and cleanup deletions.
           # Exclude temporary protection manifests.
           # This avoids loading a huge git status result into a Node.js buffer.
+
+
           git add -A -- . \
+            ':(exclude)node_modules' \
+            ':(exclude)node_modules/**' \
             ':(exclude)vidhwaan-village-targets.json' \
             ':(exclude)vidhwaan-root-targets.json'
+
 
           echo "All intended repository changes staged."
 
